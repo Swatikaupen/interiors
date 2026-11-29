@@ -1,20 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://openstorey.design/</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://openstorey.design/assets/images/home-hero.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/swatika-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-family-residence.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-crane-mural-dining-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-chinoiserie-powder-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-entry-foyer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-botanical-nursery.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-botanical-dining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-burgundy-kitchen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-living-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-emerald-fish-scale-bathroom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-formal-dining-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-brass-oak-dining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-living-dining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-dark-marble-bathroom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-dark-dining-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-parlour.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-silver-blue-bathroom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-tropical-dining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-informal-living.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-marble-penny-tile-bathroom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-formal-dining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-private-residence.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-grand-dining-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-dining-with-perch-light.jpg</image:loc></image:image>
+    <image:image><image:loc>https://openstorey.design/assets/images/portfolio-entry-foyer-with-mirror.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://openstorey.design/swatika.html</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://openstorey.design/assets/images/about-swatika-upendran.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://openstorey.design/disclosure.html</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>

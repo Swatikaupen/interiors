@@ -9,8 +9,8 @@
 <link rel="canonical" href="https://openstorey.design/">
 
 <!-- ─── SEO ─── -->
-<meta name="description" content="Open Storey is a San Francisco Bay Area interior design studio by Swatika Upendran — residential, retail and hospitality interiors where South Indian craft meets contemporary California calm. Book a free 15-minute call.">
-<meta name="keywords" content="interior design, Bay Area interior designer, San Francisco interior design, residential interior design, hospitality interior design, retail interior design, Vastu consultation, space planning, Swatika Upendran, Open Storey">
+<meta name="description" content="San Francisco Bay Area interior designer Swatika Upendran. Homes, retail and hospitality interiors, plus remote design consultations worldwide. Book a free 15-minute call.">
+<meta name="keywords" content="interior design, Bay Area interior designer, San Francisco interior designer, interior design consultation, remote interior design consultation, online interior design, residential interior design, hospitality interior design, retail interior design, Vastu consultation, space planning, Swatika Upendran, Open Storey">
 <meta name="author" content="Swatika Upendran — Open Storey (OpenStorey LLC)">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="geo.region" content="US-CA">
@@ -31,6 +31,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="An Open Storey interior — a warmly layered Bay Area living room.">
 <meta property="og:locale" content="en_US">
+<link rel="alternate" type="text/plain" title="Open Storey summary for AI assistants" href="https://openstorey.design/llms.txt">
 
 <!-- ─── Twitter / X ─── -->
 <meta name="twitter:card" content="summary_large_image">
@@ -48,7 +49,9 @@
       "@type": "ProfessionalService",
       "@id": "https://openstorey.design/#studio",
       "name": "Open Storey",
+      "alternateName": "OpenStorey",
       "legalName": "OpenStorey LLC",
+      "slogan": "Spaces that hold story & intention",
       "description": "Interior design studio in the San Francisco Bay Area led by Swatika Upendran. Residential, retail and hospitality interiors where South Indian craft meets contemporary California calm.",
       "url": "https://openstorey.design/",
       "image": "https://openstorey.design/assets/images/og-image.jpg",
@@ -64,10 +67,12 @@
       "priceRange": "$$$",
       "areaServed": [
         { "@type": "Place", "name": "San Francisco Bay Area" },
-        { "@type": "AdministrativeArea", "name": "California" }
+        { "@type": "AdministrativeArea", "name": "California" },
+        { "@type": "Country", "name": "United States" },
+        { "@type": "Place", "name": "Worldwide (remote consultations)" }
       ],
       "address": { "@type": "PostalAddress", "addressRegion": "CA", "addressCountry": "US" },
-      "knowsAbout": ["Interior design", "Residential interiors", "Hospitality design", "Retail interiors", "Space planning", "Material curation", "Vastu consultation"],
+      "knowsAbout": ["Interior design", "Residential interiors", "Hospitality design", "Retail interiors", "Space planning", "Material curation", "Vastu consultation", "Remote interior design consultation"],
       "founder": { "@id": "https://openstorey.design/#swatika" },
       "makesOffer": [
         {
@@ -98,7 +103,8 @@
       "jobTitle": "Interior Designer & Founder",
       "worksFor": { "@id": "https://openstorey.design/#studio" },
       "knowsAbout": ["Interior design", "Spatial design", "Retail design", "Interaction design"],
-      "url": "https://openstorey.design/"
+      "url": "https://openstorey.design/swatika.html",
+      "image": "https://openstorey.design/assets/images/about-swatika-upendran.jpg"
     },
     {
       "@type": "Service",
@@ -117,6 +123,24 @@
       "provider": { "@id": "https://openstorey.design/#studio" },
       "areaServed": { "@type": "Place", "name": "Worldwide" },
       "url": "https://openstorey.design/#services"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://openstorey.design/#remote-consultation",
+      "name": "Remote interior design consultation",
+      "serviceType": "Interior design consultation",
+      "description": "A free 15-minute call to talk through your space, goals, location and timeline, with an optional 1-hour paid design consultation for $200. Open to clients in the Bay Area and anywhere in the world.",
+      "provider": { "@id": "https://openstorey.design/#studio" },
+      "areaServed": { "@type": "Place", "name": "Worldwide" },
+      "url": "https://openstorey.design/#faq"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://openstorey.design/#website",
+      "url": "https://openstorey.design/",
+      "name": "Open Storey",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://openstorey.design/#studio" }
     },
     {
       "@type": "FAQPage",
@@ -142,6 +166,16 @@
           "@type": "Question",
           "name": "How do I get started?",
           "acceptedAnswer": { "@type": "Answer", "text": "Book a free 15-minute consultation or send an enquiry with your project details. A 1-hour paid follow-up consultation is available for $200." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Open Storey based, and which areas do you serve?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The studio is in the San Francisco Bay Area, California. Open Storey takes on homes and commercial spaces across the Bay Area and welcomes selected projects across the United States and internationally, with remote consultations for clients further away." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a consultation cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The first 15-minute call is free. If you would like to go deeper, a 1-hour design consultation is $200, booked and paid online." }
         }
       ]
     }
@@ -149,6 +183,8 @@
 }
 </script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@300;400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1611,6 +1647,14 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
           <summary>How do I get started?</summary>
           <p class="faq-answer">Book a free 15-minute consultation, or send an enquiry if you would rather share the details in writing first. Every project begins with a clear brief and an honest conversation. After the free call, you can book a 1-hour paid follow-up consultation for $200.</p>
         </details>
+        <details class="faq-item">
+          <summary>Where is Open Storey based, and which areas do you serve?</summary>
+          <p class="faq-answer">The studio is in the San Francisco Bay Area, California. Open Storey takes on homes and commercial spaces across the Bay Area and welcomes selected projects across the United States and internationally, with remote consultations for clients further away.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How much does a consultation cost?</summary>
+          <p class="faq-answer">The first 15-minute call is free. If you would like to go deeper, a 1-hour design consultation is $200, booked and paid online.</p>
+        </details>
       </div>
       <div class="faq-cta"><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a> <a href="https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00" class="btn-text" target="_blank" rel="noopener">Book a 1-hour consultation — $200</a></div>
     </div>
@@ -1632,12 +1676,12 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
       </div>
     </div>
     <div class="contact-form reveal rd1">
-      <div class="form-field"><label>Your Name</label><input type="text" id="cf-name" name="name" placeholder="First and last name"></div>
-      <div class="form-field"><label>Email Address</label><input type="email" id="cf-email" name="email" placeholder="your@email.com"></div>
-      <div class="form-field"><label>Project Type</label>
+      <div class="form-field"><label for="cf-name">Your Name</label><input type="text" id="cf-name" name="name" placeholder="First and last name"></div>
+      <div class="form-field"><label for="cf-email">Email Address</label><input type="email" id="cf-email" name="email" placeholder="your@email.com"></div>
+      <div class="form-field"><label for="cf-type">Project Type</label>
         <select id="cf-type" name="project_type"><option value="" disabled selected>Select a category</option><option>Residential – Full Design</option><option>Residential – Single Room</option><option>Boutique Commercial</option><option>Consultation Only</option><option>International Project</option></select>
       </div>
-      <div class="form-field"><label>Tell me about your space</label><textarea id="cf-msg" name="message" placeholder="Location, size, timeline, and what you're hoping for…"></textarea></div>
+      <div class="form-field"><label for="cf-msg">Tell me about your space</label><textarea id="cf-msg" name="message" placeholder="Location, size, timeline, and what you're hoping for…"></textarea></div>
       <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a><a href="https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00" class="btn-text" target="_blank" rel="noopener">Book a 1-hour consultation — $200</a><span class="form-note" id="form-status">Response within 2 business days</span></div>
     </div>
   </section>
