@@ -91,8 +91,8 @@
         },
         {
           "@type": "Offer",
-          "name": "In-home design consultation, South Bay",
-          "description": "Starting price. Travel beyond 5 miles of the studio is added at $0.50 a mile for the round trip.",
+          "name": "In-home design consultation, San Francisco Bay Area",
+          "description": "Starting price. Travel beyond 5 miles of the studio is added at $0.75 a mile for the round trip.",
           "price": "249",
           "priceCurrency": "USD",
           "url": "https://openstorey.design/#consultations"
@@ -147,9 +147,9 @@
       "@id": "https://openstorey.design/#in-home-consultation",
       "name": "In-home interior design consultation",
       "serviceType": "Interior design consultation",
-      "description": "A 60-minute in-home design consultation in the South Bay, from $249 plus travel beyond 5 miles at $0.50 a mile: a walk-through of your space to review layout, furniture, finishes and next steps, followed by a short written recap.",
+      "description": "A 60-minute in-home design consultation in the San Francisco Bay Area, from $249 plus travel beyond 5 miles at $0.75 a mile for the round trip: a walk-through of your space to review layout, furniture, finishes and next steps, followed by a short written recap.",
       "provider": { "@id": "https://openstorey.design/#studio" },
-      "areaServed": [{ "@type": "City", "name": "San Jose, CA" }, { "@type": "City", "name": "Santa Clara, CA" }, { "@type": "City", "name": "Sunnyvale, CA" }, { "@type": "City", "name": "Cupertino, CA" }, { "@type": "City", "name": "Mountain View, CA" }, { "@type": "City", "name": "Los Altos, CA" }, { "@type": "City", "name": "Los Altos Hills, CA" }, { "@type": "City", "name": "Palo Alto, CA" }, { "@type": "City", "name": "Campbell, CA" }, { "@type": "City", "name": "Saratoga, CA" }, { "@type": "City", "name": "Los Gatos, CA" }, { "@type": "City", "name": "Monte Sereno, CA" }, { "@type": "City", "name": "Milpitas, CA" }, { "@type": "City", "name": "Morgan Hill, CA" }],
+      "areaServed": { "@type": "Place", "name": "San Francisco Bay Area" },
       "url": "https://openstorey.design/#consultations"
     },
     {
@@ -183,7 +183,7 @@
         {
           "@type": "Question",
           "name": "How do I get started?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Book a free 15-minute consultation or send an enquiry with your project details. Paid consultations are available online for $199 (60 minutes) or in person in the South Bay from $249." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Book a free 15-minute consultation or send an enquiry with your project details. Paid consultations are available online for $199 (60 minutes) or in person in the San Francisco Bay Area from $249." }
         },
         {
           "@type": "Question",
@@ -193,7 +193,7 @@
         {
           "@type": "Question",
           "name": "How much does a consultation cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The first 15-minute call is free. A 60-minute online consultation is $199. A 60-minute in-home consultation in the South Bay starts at $249, plus travel beyond 5 miles of the studio at $0.50 a mile for the round trip. Both include a short written recap afterwards." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The first 15-minute call is free. A 60-minute online consultation is $199. A 60-minute in-home consultation in the San Francisco Bay Area starts at $249, plus travel beyond 5 miles of the studio at $0.75 a mile for the round trip. Both include a short written recap afterwards." }
         }
       ]
     }
@@ -1386,7 +1386,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
     </div>
   </section>
 
-  <!-- Consultations: in-person (South Bay) and online -->
+  <!-- Consultations: in-person (San Francisco Bay Area) and online -->
   <section class="consult" id="consultations">
     <div class="consult-inner">
       <div class="consult-header">
@@ -1399,7 +1399,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
 
       <div class="consult-offers">
         <article class="consult-card">
-          <p class="consult-kicker">In person &middot; South Bay</p>
+          <p class="consult-kicker">In person &middot; Bay Area</p>
           <h3>In-home consultation</h3>
           <p class="consult-price"><small>From</small>$249<span>60 minutes at your home</span></p>
           <p class="consult-copy">I come to you and we walk the space together. Seeing the light, the scale and how you move through the room means the advice fits the home you actually live in.</p>
@@ -1409,11 +1409,11 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
               <input id="consultZip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Your ZIP code" aria-describedby="consultZipResult">
               <button type="button" class="consult-calc-btn" id="consultZipBtn">Check</button>
             </div>
-            <p class="consult-calc-result" id="consultZipResult" aria-live="polite">Travel within 5 miles of the studio is included. Beyond that, I add the round trip at $0.50 a mile.</p>
+            <p class="consult-calc-result" id="consultZipResult" aria-live="polite">Enter your ZIP code to see your price, with travel included.</p>
           </div>
           <div class="consult-areas">
             <p class="consult-areas-label">Areas I visit</p>
-            <p class="consult-areas-list">San Jose &middot; Santa Clara &middot; Sunnyvale &middot; Cupertino &middot; Mountain View &middot; Los Altos &middot; Los Altos Hills &middot; Palo Alto &middot; Campbell &middot; Saratoga &middot; Los Gatos &middot; Monte Sereno &middot; Milpitas &middot; Morgan Hill</p>
+            <p class="consult-areas-list">San Francisco Bay Area</p>
           </div>
           <!-- TODO before launch: replace href with the $249 Stripe payment link -->
           <a href="#contact" class="btn-primary consult-book" onclick="showPage('home','contact');return false;">Book in person &middot; from $249</a>
@@ -1485,29 +1485,27 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
     </div>
   </section>
   <script>
-  /* In-home consultation price check. Miles are estimated one-way driving miles from the
-     middle of the studio's ZIP area (never a street address); nearby ZIPs all read as 5. */
+  /* In-home consultation price check for the San Francisco Bay Area. Miles are estimated
+     one-way driving miles from the middle of the studio's ZIP area (never a street address);
+     nearby ZIPs all read as 5. Travel beyond 5 miles is the round trip at $0.75 a mile. */
   (function(){
-    var BASE=249, RATE=0.5, FREE_MILES=5;
-    var ZIPS={"94022":["Los Altos & Los Altos Hills",21],"94024":["Los Altos & Los Altos Hills",18],"94040":["Mountain View",19],"94041":["Mountain View",19],"94043":["Mountain View",19],"94085":["Sunnyvale",15],"94086":["Sunnyvale",15],"94087":["Sunnyvale",15],"94089":["Sunnyvale",15],"94301":["Palo Alto",25],"94303":["Palo Alto",26],"94304":["Palo Alto",27],"94305":["Stanford",25],"94306":["Palo Alto",23],"95008":["Campbell",8],"95014":["Cupertino",15],"95030":["Los Gatos & Monte Sereno",11],"95032":["Los Gatos",9],"95035":["Milpitas",13],"95037":["Morgan Hill",17],"95050":["Santa Clara",10],"95051":["Santa Clara",12],"95054":["Santa Clara",13],"95070":["Saratoga",13],"95110":["San Jose",7],"95111":["San Jose",5],"95112":["San Jose",7],"95113":["San Jose",6],"95116":["San Jose",6],"95117":["San Jose",9],"95118":["San Jose",5],"95119":["San Jose",5],"95120":["San Jose",6],"95121":["San Jose",5],"95122":["San Jose",5],"95123":["San Jose",5],"95124":["San Jose",7],"95125":["San Jose",5],"95126":["San Jose",7],"95127":["San Jose",7],"95128":["San Jose",8],"95129":["San Jose",12],"95130":["San Jose",10],"95131":["San Jose",9],"95132":["San Jose",10],"95133":["San Jose",8],"95134":["San Jose",13],"95135":["San Jose",5],"95136":["San Jose",5],"95138":["San Jose",5],"95139":["San Jose",6],"95148":["San Jose",5]};
+    var BASE=249, RATE=0.75, FREE_MILES=5;
+    var ZIPS={"94002":["Belmont",36],"94005":["Brisbane",50],"94010":["Burlingame",43],"94014":["Daly City",52],"94015":["Daly City",54],"94019":["Half Moon Bay",44],"94020":["La Honda",28],"94021":["Loma Mar",30],"94022":["Los Altos & Los Altos Hills",21],"94024":["Los Altos & Los Altos Hills",18],"94025":["Menlo Park",27],"94027":["Atherton",29],"94028":["Portola Valley",27],"94030":["Millbrae",46],"94038":["Moss Beach",49],"94040":["Mountain View",19],"94041":["Mountain View",19],"94043":["Mountain View",19],"94044":["Pacifica",51],"94060":["Pescadero",36],"94061":["Redwood City",31],"94062":["Redwood City",33],"94063":["Redwood City",30],"94065":["Redwood City",35],"94066":["San Bruno",49],"94070":["San Carlos",34],"94074":["San Gregorio",35],"94080":["South San Francisco",50],"94085":["Sunnyvale",15],"94086":["Sunnyvale",15],"94087":["Sunnyvale",15],"94089":["Sunnyvale",15],"94101":["San Francisco",56],"94102":["San Francisco",57],"94103":["San Francisco",56],"94104":["San Francisco",57],"94105":["San Francisco",56],"94107":["San Francisco",55],"94108":["San Francisco",57],"94109":["San Francisco",57],"94110":["San Francisco",55],"94111":["San Francisco",57],"94112":["San Francisco",54],"94114":["San Francisco",56],"94115":["San Francisco",58],"94116":["San Francisco",58],"94117":["San Francisco",57],"94118":["San Francisco",59],"94121":["San Francisco",60],"94122":["San Francisco",59],"94123":["San Francisco",59],"94124":["San Francisco",52],"94127":["San Francisco",56],"94128":["San Francisco",46],"94129":["San Francisco",60],"94130":["San Francisco",57],"94131":["San Francisco",56],"94132":["San Francisco",56],"94133":["San Francisco",58],"94134":["San Francisco",53],"94141":["San Francisco",56],"94143":["San Francisco",58],"94158":["San Francisco",55],"94188":["San Francisco",56],"94301":["Palo Alto",25],"94303":["Palo Alto",26],"94304":["Palo Alto",27],"94305":["Stanford",25],"94306":["Palo Alto",23],"94401":["San Mateo",41],"94402":["San Mateo",40],"94403":["San Mateo",38],"94404":["San Mateo",37],"94501":["Alameda",50],"94502":["Alameda",46],"94503":["American Canyon",79],"94505":["Discovery Bay",53],"94506":["Danville",46],"94507":["Alamo",49],"94508":["Angwin",115],"94509":["Antioch",59],"94510":["Benicia",69],"94512":["Birds Landing",72],"94513":["Brentwood",55],"94514":["Byron",47],"94515":["Calistoga",119],"94517":["Clayton",53],"94518":["Concord",57],"94519":["Concord",59],"94520":["Concord",60],"94521":["Concord",57],"94523":["Pleasant Hill",58],"94525":["Crockett",69],"94526":["Danville",45],"94530":["El Cerrito",61],"94531":["Antioch",57],"94533":["Fairfield",83],"94534":["Fairfield",82],"94535":["Travis AFB",82],"94536":["Fremont",26],"94538":["Fremont",23],"94539":["Fremont",21],"94541":["Hayward",37],"94542":["Hayward",34],"94544":["Hayward",33],"94545":["Hayward",34],"94546":["Castro Valley",38],"94547":["Hercules",67],"94549":["Lafayette",54],"94550":["Livermore",33],"94551":["Livermore",39],"94552":["Castro Valley",38],"94553":["Martinez",62],"94555":["Fremont",28],"94556":["Moraga",50],"94558":["Napa",101],"94559":["Napa",89],"94560":["Newark",25],"94561":["Oakley",60],"94563":["Orinda",54],"94564":["Pinole",67],"94565":["Pittsburg",60],"94566":["Pleasanton",32],"94567":["Pope Valley",117],"94568":["Dublin",37],"94571":["Rio Vista",74],"94572":["Rodeo",68],"94574":["St. Helena",110],"94575":["Moraga",42],"94576":["Deer Park",113],"94577":["San Leandro",42],"94578":["San Leandro",40],"94579":["San Leandro",40],"94580":["San Lorenzo",38],"94582":["San Ramon",40],"94583":["San Ramon",40],"94585":["Suisun City",73],"94586":["Sunol",28],"94587":["Union City",29],"94588":["Pleasanton",34],"94589":["Vallejo",78],"94590":["Vallejo",74],"94591":["Vallejo",72],"94592":["Vallejo",74],"94595":["Walnut Creek",52],"94596":["Walnut Creek",54],"94597":["Walnut Creek",55],"94598":["Walnut Creek",54],"94599":["Yountville",99],"94601":["Oakland",49],"94602":["Oakland",50],"94603":["Oakland",44],"94605":["Oakland",46],"94606":["Oakland",51],"94607":["Oakland",53],"94608":["Emeryville",55],"94609":["Oakland",54],"94610":["Oakland",52],"94611":["Oakland",54],"94612":["Oakland",52],"94615":["Oakland",53],"94617":["Oakland",52],"94618":["Oakland",54],"94619":["Oakland",48],"94621":["Oakland",46],"94702":["Berkeley",57],"94703":["Berkeley",56],"94704":["Berkeley",56],"94705":["Berkeley",55],"94706":["Albany",59],"94707":["Berkeley",59],"94708":["Berkeley",58],"94709":["Berkeley",57],"94710":["Berkeley",58],"94801":["Richmond",65],"94803":["El Sobrante",65],"94804":["Richmond",63],"94805":["Richmond",64],"94806":["San Pablo",66],"94850":["Richmond",64],"94901":["San Rafael",73],"94903":["San Rafael",80],"94904":["Greenbrae",72],"94920":["Belvedere Tiburon",65],"94922":["Bodega",116],"94923":["Bodega Bay",118],"94924":["Bolinas",77],"94925":["Corte Madera",70],"94928":["Rohnert Park",105],"94930":["Fairfax",77],"94931":["Cotati",104],"94937":["Inverness",98],"94939":["Larkspur",72],"94940":["Marshall",102],"94941":["Mill Valley",69],"94945":["Novato",85],"94946":["Nicasio",86],"94947":["Novato",84],"94949":["Novato",80],"94951":["Penngrove",101],"94952":["Petaluma",97],"94954":["Petaluma",95],"94956":["Point Reyes Station",92],"94960":["San Anselmo",76],"94965":["Sausalito",65],"94970":["Stinson Beach",74],"94972":["Valley Ford",112],"94974":["San Quentin",70],"94999":["Petaluma",98],"95008":["Campbell",8],"95014":["Cupertino",15],"95020":["Gilroy",28],"95030":["Los Gatos & Monte Sereno",11],"95032":["Los Gatos",9],"95035":["Milpitas",13],"95037":["Morgan Hill",17],"95046":["San Martin",22],"95050":["Santa Clara",10],"95051":["Santa Clara",12],"95054":["Santa Clara",13],"95070":["Saratoga",13],"95101":["San Jose",10],"95110":["San Jose",7],"95111":["San Jose",5],"95112":["San Jose",7],"95113":["San Jose",6],"95116":["San Jose",6],"95117":["San Jose",9],"95118":["San Jose",5],"95119":["San Jose",5],"95120":["San Jose",6],"95121":["San Jose",5],"95122":["San Jose",5],"95123":["San Jose",5],"95124":["San Jose",7],"95125":["San Jose",5],"95126":["San Jose",7],"95127":["San Jose",7],"95128":["San Jose",8],"95129":["San Jose",12],"95130":["San Jose",10],"95131":["San Jose",9],"95132":["San Jose",10],"95133":["San Jose",8],"95134":["San Jose",13],"95135":["San Jose",5],"95136":["San Jose",5],"95138":["San Jose",5],"95139":["San Jose",6],"95140":["Mount Hamilton",12],"95141":["San Jose",7],"95148":["San Jose",5],"95401":["Santa Rosa",114],"95403":["Santa Rosa",116],"95404":["Santa Rosa",112],"95405":["Santa Rosa",111],"95407":["Santa Rosa",111],"95409":["Santa Rosa",111],"95412":["Annapolis",154],"95421":["Cazadero",141],"95425":["Cloverdale",147],"95436":["Forestville",123],"95439":["Fulton",118],"95441":["Geyserville",138],"95442":["Glen Ellen",101],"95444":["Graton",117],"95446":["Guerneville",127],"95448":["Healdsburg",130],"95450":["Jenner",135],"95452":["Kenwood",105],"95462":["Monte Rio",126],"95465":["Occidental",121],"95472":["Sebastopol",114],"95476":["Sonoma",93],"95492":["Windsor",123],"95620":["Dixon",96],"95687":["Vacaville",89],"95688":["Vacaville",92]};
     var input=document.getElementById('consultZip');
     var btn=document.getElementById('consultZipBtn');
     var out=document.getElementById('consultZipResult');
     if(!input||!out) return;
     function money(n){ return '$'+n.toLocaleString('en-US'); }
-    function say(text, price){
-      out.textContent=text;
-      if(price){ var b=document.createElement('strong'); b.textContent=' Your price: '+price+'.'; out.appendChild(b); }
-    }
     function check(){
       var zip=(input.value||'').replace(/\D/g,'').slice(0,5);
-      if(zip.length!==5){ say('Please enter a 5-digit ZIP code.'); return; }
+      if(zip.length!==5){ out.textContent='Please enter a 5-digit ZIP code.'; return; }
       var row=ZIPS[zip];
-      if(!row){ say('That ZIP is outside the areas I usually visit. Send an enquiry and I\u2019ll let you know if I can come, and what travel would cost.'); return; }
-      var place=row[0], miles=row[1];
-      var fee=Math.round(Math.max(0, miles-FREE_MILES)*2*RATE);
-      if(fee===0){ say(place+' ('+zip+') is within 5 miles of the studio, so travel is included.', money(BASE)); return; }
-      say(place+' ('+zip+') is about '+miles+' miles away. Travel for the round trip: '+money(fee)+'.', money(BASE+fee));
+      if(!row){ out.textContent='That ZIP is outside the Bay Area. Send an enquiry and I\u2019ll let you know if I can come, and what it would cost.'; return; }
+      var fee=Math.round(Math.max(0, row[1]-FREE_MILES)*2*RATE);
+      out.textContent=row[0]+' ('+zip+'). ';
+      var b=document.createElement('strong'); b.textContent='Your price: '+money(BASE+fee);
+      out.appendChild(b);
+      out.appendChild(document.createTextNode(', travel included.'));
     }
     if(btn) btn.addEventListener('click', check);
     input.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); check(); } });
@@ -1858,7 +1856,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         </details>
         <details class="faq-item">
           <summary>How do I get started?</summary>
-          <p class="faq-answer">Book a free 15-minute consultation, or send an enquiry if you would rather share the details in writing first. Every project begins with a clear brief and an honest conversation. If you would like to go deeper, book a 60-minute online consultation ($199) or an in-home consultation in the South Bay (from $249).</p>
+          <p class="faq-answer">Book a free 15-minute consultation, or send an enquiry if you would rather share the details in writing first. Every project begins with a clear brief and an honest conversation. If you would like to go deeper, book a 60-minute online consultation ($199) or an in-home consultation in the San Francisco Bay Area (from $249).</p>
         </details>
         <details class="faq-item">
           <summary>Where is Open Storey based, and which areas do you serve?</summary>
@@ -1866,7 +1864,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         </details>
         <details class="faq-item">
           <summary>How much does a consultation cost?</summary>
-          <p class="faq-answer">The first 15-minute call is free. A 60-minute online consultation is $199. A 60-minute in-home consultation in the South Bay starts at $249, plus travel beyond 5 miles of the studio at $0.50 a mile for the round trip. Both include a short written recap afterwards.</p>
+          <p class="faq-answer">The first 15-minute call is free. A 60-minute online consultation is $199. A 60-minute in-home consultation in the San Francisco Bay Area starts at $249, plus travel beyond 5 miles of the studio at $0.75 a mile for the round trip. Both include a short written recap afterwards.</p>
         </details>
       </div>
       <div class="faq-cta"><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a> <a href="#consultations" class="btn-text" onclick="showPage('home','consultations');return false;">Paid consultations &middot; from $199</a></div>
