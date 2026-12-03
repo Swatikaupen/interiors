@@ -1507,7 +1507,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
       out.textContent=row[0]+' ('+zip+'). ';
       var b=document.createElement('strong'); b.textContent='Your price: '+money(total);
       out.appendChild(b);
-      out.appendChild(document.createTextNode(', travel included.'));
+      out.appendChild(document.createTextNode(', travel included. Enter this amount when you book.'));
     }
     if(btn) btn.addEventListener('click', check);
     input.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); check(); } });
