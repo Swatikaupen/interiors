@@ -34,13 +34,6 @@
     <image:image><image:loc>https://openstorey.design/assets/images/portfolio-entry-foyer-with-mirror.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://openstorey.design/swatika.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://openstorey.design/assets/images/about-swatika-upendran.jpg</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://openstorey.design/disclosure.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
