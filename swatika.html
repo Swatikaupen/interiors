@@ -52,7 +52,7 @@
       "image": "https://openstorey.design/assets/images/about-swatika-upendran.jpg",
       "email": "Swatika@openstorey.design",
       "worksFor": { "@id": "https://openstorey.design/#studio" },
-      "knowsAbout": ["Interior design", "Spatial design", "Residential interiors", "Retail interiors", "Hospitality interiors", "Material curation", "Vastu"]
+      "knowsAbout": ["Interior design", "Spatial design", "Residential interiors", "Retail interiors", "Hospitality interiors", "Material curation"]
     },
     {
       "@type": "ProfessionalService",
@@ -62,7 +62,7 @@
       "email": "hello@openstorey.design",
       "areaServed": ["San Francisco Bay Area", "California", "United States", "Worldwide"],
       "address": { "@type": "PostalAddress", "addressRegion": "CA", "addressCountry": "US" },
-      "serviceType": ["Residential interior design", "Retail interior design", "Hospitality interior design", "Space planning", "Material curation", "Vastu consultation"]
+      "serviceType": ["Residential interior design", "Retail interior design", "Hospitality interior design", "Space planning", "Material curation"]
     },
     {
       "@type": "BreadcrumbList",
@@ -134,7 +134,7 @@ h1 em{display:block;color:var(--terra);font-weight:300;}
 .services-inner{max-width:1280px;margin:0 auto;}
 .services-head{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;margin-bottom:4rem;}
 .services-head p{max-width:550px;margin-bottom:.7rem;color:rgba(250,248,244,.52);line-height:1.9;}
-.service-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(250,248,244,.18);}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(250,248,244,.18);}
 .service{padding:2.2rem 1.5rem 2rem 0;border-right:1px solid rgba(250,248,244,.14);}
 .service+.service{padding-left:1.5rem;}
 .service:last-child{border-right:0;}
@@ -169,13 +169,13 @@ h1 em{display:block;color:var(--terra);font-weight:300;}
   .hero-copy{padding-top:5rem;padding-bottom:4rem;}
   .hero-portrait{min-height:70svh;}
   .story,.services-head,.journey-intro,.experience-inner{grid-template-columns:1fr;gap:2.5rem;}
-  .service-grid{grid-template-columns:repeat(2,1fr);}
-  .service:nth-child(2){border-right:0;}
-  .service:nth-child(3),.service:nth-child(4){border-top:1px solid rgba(250,248,244,.14);}
   .journey-grid{grid-template-columns:1fr;}
   .place,.place+.place{padding:2rem 0;border-left:0;border-bottom:1px solid var(--mist);}
 }
 @media (max-width:600px){
+  .service-grid{grid-template-columns:1fr;}
+  .service,.service+.service{padding:2rem 0;border-right:0;}
+  .service+.service{border-top:1px solid rgba(250,248,244,.14);}
   .studio-header{align-items:flex-start;}
   .header-actions{gap:.8rem;}
   .header-actions a:first-child{display:none;}
@@ -267,11 +267,6 @@ h1 em{display:block;color:var(--terra);font-weight:300;}
           <span>03</span>
           <h3>Space &amp; Material</h3>
           <p>Planning, finishes, lighting and object curation brought together as one coherent interior.</p>
-        </article>
-        <article class="service">
-          <span>04</span>
-          <h3>Vastu Consultation</h3>
-          <p>Vastu-informed guidance interpreted with sensitivity for contemporary homes and lifestyles.</p>
         </article>
       </div>
     </div>
