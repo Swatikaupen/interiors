@@ -185,7 +185,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@300;400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --ivory:#F5F0E8;--warm:#FAF8F4;--ink:#1A1714;
@@ -198,7 +198,7 @@
 }
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;background:var(--warm);}
-body{background:var(--warm);color:var(--ink);font-family:'Karla',sans-serif;font-weight:300;overflow-x:hidden;cursor:none;font-size:16px;}
+body{background:var(--warm);color:var(--ink);font-family:'Manrope',sans-serif;font-weight:300;overflow-x:hidden;cursor:none;font-size:16px;}
 
 /* grain */
 body::before{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px;}
@@ -346,7 +346,7 @@ h2 em{font-style:italic;color:var(--terra);}
 .faq-item{border-bottom:1px solid var(--mist);}
 .faq-item summary{list-style:none;cursor:pointer;padding:1.5rem 3rem 1.5rem 0;font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--ink);position:relative;}
 .faq-item summary::-webkit-details-marker{display:none;}
-.faq-item summary::after{content:'+';position:absolute;right:.2rem;top:1.35rem;font-family:'Karla',sans-serif;font-size:1.25rem;font-weight:300;color:var(--terra);}
+.faq-item summary::after{content:'+';position:absolute;right:.2rem;top:1.35rem;font-family:'Manrope',sans-serif;font-size:1.25rem;font-weight:300;color:var(--terra);}
 .faq-item[open] summary::after{content:'−';}
 .faq-answer{max-width:700px;padding:0 3rem 1.5rem 0;font-size:.9rem;line-height:1.9;color:var(--stone);}
 .faq-cta{margin-top:2.5rem;}
@@ -376,7 +376,7 @@ blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:cl
 .form-field{border-bottom:1px solid rgba(255,255,255,.1);padding:1.8rem 0;}
 .form-field:first-child{border-top:1px solid rgba(255,255,255,.1);}
 .form-field label{display:block;font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem;}
-.form-field input,.form-field textarea,.form-field select{width:100%;background:transparent;border:none;outline:none;font-family:'Karla',sans-serif;font-size:1rem;font-weight:300;color:var(--ivory);resize:none;appearance:none;-webkit-appearance:none;}
+.form-field input,.form-field textarea,.form-field select{width:100%;background:transparent;border:none;outline:none;font-family:'Manrope',sans-serif;font-size:1rem;font-weight:300;color:var(--ivory);resize:none;appearance:none;-webkit-appearance:none;}
 .form-field input::placeholder,.form-field textarea::placeholder{color:rgba(245,240,232,.55);}
 .form-field select option{background:var(--ink);}
 .form-field textarea{height:75px;}
@@ -442,7 +442,7 @@ blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:cl
 .conf-desc{font-size:.82rem;line-height:1.9;color:rgba(245,240,232,.45);margin-bottom:3rem;}
 .conf-pw-wrap{border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:1rem;margin-bottom:.8rem;}
 .conf-pw-label{display:block;font-size:.5rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;}
-.conf-pw-input{width:100%;background:transparent;border:none;outline:none;font-family:'Karla',sans-serif;font-size:1rem;font-weight:300;color:var(--ivory);letter-spacing:.35em;text-align:center;}
+.conf-pw-input{width:100%;background:transparent;border:none;outline:none;font-family:'Manrope',sans-serif;font-size:1rem;font-weight:300;color:var(--ivory);letter-spacing:.35em;text-align:center;}
 .conf-pw-input::placeholder{color:rgba(245,240,232,.2);letter-spacing:.1em;}
 .conf-err{font-size:.62rem;color:var(--terra);min-height:1.2rem;text-align:center;margin-bottom:1.5rem;}
 .conf-btn{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ink);background:var(--ivory);border:none;padding:1.1rem 3rem;cursor:none;width:100%;transition:background .3s,color .3s;}
@@ -790,7 +790,7 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
   cursor: none;
   padding: .65rem 1.5rem;
   border-radius: 100px;
-  font-family: 'Karla', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-size: .6rem;
   letter-spacing: .18em;
   text-transform: uppercase;
@@ -960,14 +960,14 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
   flex: 1; background: rgba(255,255,255,.07);
   border: 1px solid rgba(255,255,255,.15); border-right: none;
   outline: none; padding: .9rem 1.4rem;
-  font-family: 'Karla', sans-serif; font-size: .82rem; font-weight: 300;
+  font-family: 'Manrope', sans-serif; font-size: .82rem; font-weight: 300;
   color: var(--ivory); transition: border-color .3s;
 }
 .coming-soon-notify input::placeholder { color: rgba(245,240,232,.28); }
 .coming-soon-notify input:focus { border-color: rgba(255,255,255,.35); }
 .coming-soon-notify button {
   background: var(--terra); border: none; color: var(--ivory);
-  font-family: 'Karla', sans-serif; font-size: .58rem;
+  font-family: 'Manrope', sans-serif; font-size: .58rem;
   letter-spacing: .2em; text-transform: uppercase;
   padding: .9rem 1.6rem; cursor: none; white-space: nowrap;
   transition: background .3s;
@@ -1079,9 +1079,9 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 .cs-page-title em{font-style:italic;color:var(--gold);}
 .cs-page-desc{font-size:1rem;line-height:1.9;color:rgba(245,240,232,.5);margin-bottom:3rem;}
 .cs-notify{display:flex;max-width:380px;margin:0 auto 2rem;}
-.cs-notify input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-right:none;outline:none;padding:.9rem 1.4rem;font-family:'Karla',sans-serif;font-size:.95rem;color:var(--ivory);}
+.cs-notify input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-right:none;outline:none;padding:.9rem 1.4rem;font-family:'Manrope',sans-serif;font-size:.95rem;color:var(--ivory);}
 .cs-notify input::placeholder{color:rgba(245,240,232,.4);}
-.cs-notify button{background:var(--terra);border:none;color:var(--ivory);font-family:'Karla',sans-serif;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;padding:.9rem 1.6rem;cursor:pointer;transition:background .3s;}
+.cs-notify button{background:var(--terra);border:none;color:var(--ivory);font-family:'Manrope',sans-serif;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;padding:.9rem 1.6rem;cursor:pointer;transition:background .3s;}
 .cs-notify button:hover{background:var(--gold);}
 .cs-note{font-size:.68rem;line-height:1.6;color:rgba(245,240,232,.42);min-height:1.4rem;}
 .cs-back{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,240,232,.35);text-decoration:none;transition:color .3s;}
@@ -1120,6 +1120,42 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
   .conf-proj-back{cursor:pointer;}
 }
 
+/* ── Typography refresh (Dec 2026): Cormorant Garamond display + Manrope text,
+   after the editorial luxury pairing Swat chose for reference. Typography only. ── */
+body{font-family:'Manrope',system-ui,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;}
+strong,b,.about-text p strong,.finds-intro-text p strong,.finds-disclosure strong{font-weight:600;}
+/* Serif display: regular weight, slightly tight, with the Th / ft ligatures the reference uses */
+h1,h2,.hero-title,.finds-hero-title,.conf-title,.cs-page-title,.coming-soon-title,.conf-proj-detail-title,
+.service-card h3,.step-title,.faq-item summary,.card-title,.conf-card-title,.product-name,blockquote,.about-accent-box p,
+.nav-logo,.marquee-item,.sb-num,.stat-num,.step-num,.phil-card .num,.service-card .num,.lede-serif{
+  font-family:'Cormorant Garamond','Cormorant',Garamond,serif;
+  font-variant-ligatures:common-ligatures discretionary-ligatures;font-feature-settings:"liga" 1,"dlig" 1,"kern" 1;}
+h2,.hero-title,.finds-hero-title,.conf-title,.cs-page-title,.coming-soon-title,.conf-proj-detail-title{font-weight:400;letter-spacing:-.018em;text-wrap:balance;}
+.hero-title{line-height:1.02;}
+h2{line-height:1.04;}
+h2 em,.hero-title em,.finds-hero-title em,.conf-title em,.cs-page-title em,.coming-soon-title em{font-weight:400;letter-spacing:-.01em;}
+.service-card h3,.step-title,.faq-item summary,.conf-card-title{font-weight:400;letter-spacing:-.005em;}
+/* Serif lede paragraphs, like the reference's manifesto block */
+.services-lede,.phil-left > p:first-of-type,.faq-intro{font-family:'Cormorant Garamond',Garamond,serif;font-weight:400;font-size:1.32rem;line-height:1.45;color:var(--charcoal);letter-spacing:-.003em;}
+/* Sans body: calm, readable */
+.phil-left p,.phil-card p,.service-card p,.about-text > p:not(.section-label),.step-text,.faq-answer,.finds-intro-text p,.conf-card-desc,.conf-proj-detail-desc,.contact-desc,.finds-editorial-desc,.cs-page-desc,.hero-sub{line-height:1.8;letter-spacing:.002em;}
+.phil-left > p:not(:first-of-type),.about-text > p:not(.section-label){font-size:.9rem;}
+/* Small caps UI labels: Manrope medium, tracked a little tighter than before so they stay crisp */
+.section-label,.hero-eyebrow,.nav-links a,.btn-primary,.btn-text,.btn-submit,.sb-label,.stat-label,.phil-card h3,.card-tag,
+.cite-name,.contact-label,.form-field label,.finds-hero-eyebrow,.finds-tab,.finds-tab-label,.product-cat,.product-badge,.product-link,
+.conf-eyebrow,.conf-badge,.conf-btn,.conf-card-tag,.conf-logout,.conf-pw-label,.scope-tag,.footer-social a,.scroll-hint,.pt,.cs-page-eyebrow,
+.cs-back,.cs-notify button,.conf-proj-view,.conf-proj-back,.nav-sub,.about-accent-box cite{font-family:'Manrope',sans-serif;font-weight:500;letter-spacing:.16em;}
+.nav-sub{letter-spacing:.28em;}
+/* Nothing smaller than ~10px, so labels stay legible on phones */
+.hero-eyebrow,.finds-hero-eyebrow,.conf-eyebrow,.sb-label,.scope-tag,.conf-badge,.footer-social a,.about-accent-box cite,.scroll-hint{font-size:max(.64rem,10px);}
+.card-tag,.product-cat,.product-badge,.conf-card-tag,.conf-pw-label,.finds-tab-label,.pt-count{font-size:max(.62rem,10px);}
+.btn-primary,.btn-text,.product-link,.finds-tab,.conf-btn,.conf-logout,.pt{font-size:max(.66rem,10.5px);}
+.footer-copy{font-size:max(.62rem,10px);}
+@media (max-width: 768px){
+  .services-lede,.phil-left > p:first-of-type,.faq-intro{font-size:1.18rem;line-height:1.45;}
+  .hero-title{line-height:1.04;letter-spacing:-.012em;}
+  h2{letter-spacing:-.012em;}
+}
 </style>
 <!-- Calendly badge widget begin -->
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
