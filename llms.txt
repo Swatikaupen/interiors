@@ -7,7 +7,6 @@
 - Homeowners in San Francisco and the wider Bay Area planning a whole-home redesign, a single room, or a renovation layout
 - Clients elsewhere in the United States or abroad who want a remote design consultation or an international project
 - Owners of boutique shops, hospitality venues and considered commercial spaces
-- Anyone wanting a Vastu-informed review of a floor plan for a contemporary home
 
 ## Services
 
@@ -15,12 +14,13 @@
 - Space planning: clearer layouts and better flow, whether renovating or starting fresh
 - Retail and hospitality interiors: material-rich commercial spaces shaped around how people discover, gather, pause and remember a place
 - Material curation, lighting, finishes and object curation brought together as one interior
-- Vastu consultation: a practical conversation about orientation, balance and how a floor plan supports everyday life
 
 ## How to book
 
 - Free 15-minute call (space, goals, location, rough timeline, and whether the studio is a good fit): https://calendly.com/openstorey-design/30min
-- 1-hour design consultation, $200, booked and paid online: https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00
+- Online design consultation, 60-minute video call, $199, open to clients anywhere: https://openstorey.design/#consultations
+- In-home design consultation, 60 minutes, from $249 depending on location, anywhere in the San Francisco Bay Area: https://openstorey.design/#consultations
+- Each paid consultation covers layout and plans, questions, furniture and finish choices, and next steps, with a short written recap afterwards
 - Written enquiry: hello@openstorey.design, or the enquiry form at https://openstorey.design/#contact
 - Studio hours: Monday to Friday, 11am to 7pm Pacific time
 

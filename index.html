@@ -10,7 +10,7 @@
 
 <!-- ─── SEO ─── -->
 <meta name="description" content="San Francisco Bay Area interior designer Swatika Upendran. Homes, retail and hospitality interiors, plus remote design consultations worldwide. Book a free 15-minute call.">
-<meta name="keywords" content="interior design, Bay Area interior designer, San Francisco interior designer, interior design consultation, remote interior design consultation, online interior design, residential interior design, hospitality interior design, retail interior design, Vastu consultation, space planning, Swatika Upendran, Open Storey">
+<meta name="keywords" content="interior design, Bay Area interior designer, San Francisco interior designer, interior design consultation, remote interior design consultation, online interior design, residential interior design, hospitality interior design, retail interior design, space planning, Swatika Upendran, Open Storey">
 <meta name="author" content="Swatika Upendran — Open Storey (OpenStorey LLC)">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="geo.region" content="US-CA">
@@ -72,7 +72,7 @@
         { "@type": "Place", "name": "Worldwide (remote consultations)" }
       ],
       "address": { "@type": "PostalAddress", "addressRegion": "CA", "addressCountry": "US" },
-      "knowsAbout": ["Interior design", "Residential interiors", "Hospitality design", "Retail interiors", "Space planning", "Material curation", "Vastu consultation", "Remote interior design consultation"],
+      "knowsAbout": ["Interior design", "Residential interiors", "Hospitality design", "Retail interiors", "Space planning", "Material curation", "Remote interior design consultation"],
       "founder": { "@id": "https://openstorey.design/#swatika" },
       "makesOffer": [
         {
@@ -84,10 +84,18 @@
         },
         {
           "@type": "Offer",
-          "name": "1-hour design consultation",
-          "price": "200",
+          "name": "60-minute online design consultation",
+          "price": "199",
           "priceCurrency": "USD",
-          "url": "https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00"
+          "url": "https://openstorey.design/#consultations"
+        },
+        {
+          "@type": "Offer",
+          "name": "In-home design consultation, San Francisco Bay Area",
+          "description": "Starting price. The final price depends on where you live in the San Francisco Bay Area.",
+          "price": "249",
+          "priceCurrency": "USD",
+          "url": "https://openstorey.design/#consultations"
         }
       ],
       "potentialAction": {
@@ -129,10 +137,20 @@
       "@id": "https://openstorey.design/#remote-consultation",
       "name": "Remote interior design consultation",
       "serviceType": "Interior design consultation",
-      "description": "A free 15-minute call to talk through your space, goals, location and timeline, with an optional 1-hour paid design consultation for $200. Open to clients in the Bay Area and anywhere in the world.",
+      "description": "A 60-minute online design consultation for $199: a video call to review plans and layouts, answer questions, check furniture and finish choices, and agree next steps, followed by a short written recap. Open to clients anywhere in the world.",
       "provider": { "@id": "https://openstorey.design/#studio" },
       "areaServed": { "@type": "Place", "name": "Worldwide" },
-      "url": "https://openstorey.design/#faq"
+      "url": "https://openstorey.design/#consultations"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://openstorey.design/#in-home-consultation",
+      "name": "In-home interior design consultation",
+      "serviceType": "Interior design consultation",
+      "description": "A 60-minute in-home design consultation in the San Francisco Bay Area, from $249 depending on location: a walk-through of your space to review layout, furniture, finishes and next steps, followed by a short written recap.",
+      "provider": { "@id": "https://openstorey.design/#studio" },
+      "areaServed": { "@type": "Place", "name": "San Francisco Bay Area" },
+      "url": "https://openstorey.design/#consultations"
     },
     {
       "@type": "WebSite",
@@ -155,7 +173,7 @@
         {
           "@type": "Question",
           "name": "What kinds of spaces do you design?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Open Storey designs residential interiors, single rooms, space plans, boutique retail and hospitality, thoughtful commercial spaces, and Vastu consultations." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Storey designs residential interiors, single rooms, space plans, boutique retail and hospitality, and thoughtful commercial spaces." }
         },
         {
           "@type": "Question",
@@ -165,7 +183,7 @@
         {
           "@type": "Question",
           "name": "How do I get started?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Book a free 15-minute consultation or send an enquiry with your project details. A 1-hour paid follow-up consultation is available for $200." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Book a free 15-minute consultation or send an enquiry with your project details. Paid consultations are available online for $199 (60 minutes) or in person in the San Francisco Bay Area from $249." }
         },
         {
           "@type": "Question",
@@ -175,7 +193,7 @@
         {
           "@type": "Question",
           "name": "How much does a consultation cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The first 15-minute call is free. If you would like to go deeper, a 1-hour design consultation is $200, booked and paid online." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The first 15-minute call is free. A 60-minute online consultation is $199. A 60-minute in-home consultation in the San Francisco Bay Area starts at $249, depending on where you live. Both include a short written recap afterwards." }
         }
       ]
     }
@@ -283,12 +301,77 @@ h2 em{font-style:italic;color:var(--terra);}
 .services-inner{max-width:1440px;margin:0 auto;}
 .services-header{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:end;margin-bottom:3rem;}
 .services-lede{font-size:.94rem;line-height:1.95;color:var(--deep-earth);max-width:520px;}
-.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--mist);}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--mist);}
 .service-card{background:var(--ivory);padding:2rem;min-height:220px;}
 .service-card .num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--mist);line-height:1;margin-bottom:1.2rem;}
 .service-card h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:.8rem;}
 .service-card p{font-size:.86rem;line-height:1.8;color:var(--stone);}
 .services-cta{margin-top:2.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;}
+
+/* ══ CONSULTATIONS ══ */
+.consult{padding:5rem 5rem;background:var(--warm);}
+.consult-inner{max-width:1440px;margin:0 auto;}
+.consult-header{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:end;margin-bottom:3rem;}
+.consult-lede{font-size:.94rem;line-height:1.95;color:var(--deep-earth);max-width:520px;}
+.consult-offers{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--mist);border:1px solid var(--mist);}
+.consult-card{background:var(--ivory);padding:2.6rem 2.8rem;display:flex;flex-direction:column;gap:1.1rem;}
+.consult-kicker{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);}
+.consult-card h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--ink);line-height:1.1;}
+.consult-price{font-family:'Cormorant Garamond',serif;font-size:3.4rem;font-weight:300;color:var(--ink);line-height:1;display:flex;align-items:baseline;flex-wrap:wrap;gap:.4rem 1rem;padding-bottom:1.2rem;border-bottom:1px solid var(--mist);}
+.consult-price span{font-family:'Karla',sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);}
+.consult-copy{font-size:.9rem;line-height:1.85;color:var(--deep-earth);max-width:520px;}
+.consult-areas{background:var(--warm);padding:1.1rem 1.3rem;border:1px solid var(--mist);}
+.consult-price small{font-family:'Karla',sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);align-self:center;}
+.consult-calc{background:var(--warm);border:1px solid var(--mist);padding:1.1rem 1.3rem;}
+.consult-calc-label{display:block;font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);margin-bottom:.7rem;}
+.consult-calc-row{display:flex;gap:.6rem;}
+.consult-calc-row input{flex:1 1 auto;min-width:0;font-family:'Karla',sans-serif;font-size:16px;font-weight:300;color:var(--ink);background:#fff;border:1px solid var(--mist);border-radius:0;padding:.7rem .9rem;-webkit-appearance:none;appearance:none;}
+.consult-calc-row input:focus{outline:2px solid var(--terra);outline-offset:1px;}
+.consult-calc-btn{flex:0 0 auto;font-family:'Karla',sans-serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--warm);background:var(--ink);border:none;border-radius:0;padding:0 1.5rem;transition:background .3s;}
+.consult-calc-btn:hover,.consult-calc-btn:focus-visible{background:var(--terra);}
+.consult-calc-result{margin-top:.8rem;font-size:.84rem;line-height:1.7;color:var(--stone);}
+.consult-calc-result strong{font-weight:400;color:var(--ink);}
+.consult-areas-label{font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);margin-bottom:.5rem;}
+.consult-areas-list{font-size:.84rem;line-height:1.85;color:var(--stone);}
+.consult-book{margin-top:auto;align-self:flex-start;}
+.consult-note{margin-top:1.2rem;font-size:.82rem;line-height:1.8;color:var(--stone);}
+.consult-details{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:4rem;margin-top:3.5rem;}
+.consult-col h4{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);font-weight:400;margin-bottom:1rem;}
+.consult-list{list-style:none;}
+.consult-list li{padding:.85rem 0;border-top:1px solid var(--mist);font-size:.86rem;line-height:1.7;color:var(--stone);}
+.consult-list li strong{display:block;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.22rem;color:var(--ink);line-height:1.3;margin-bottom:.15rem;}
+.consult-list-plain li{padding-left:1.3rem;position:relative;}
+.consult-list-plain li::before{content:'';position:absolute;left:0;top:1.55rem;width:7px;height:1px;background:var(--terra);}
+.consult-after{padding-top:.85rem;border-top:1px solid var(--mist);font-size:.9rem;line-height:1.9;color:var(--deep-earth);}
+.consult-reviews{margin-top:4rem;padding-top:3rem;border-top:1px solid var(--mist);}
+.consult-reviews-label{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);margin-bottom:.8rem;}
+.consult-reviews h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--ink);line-height:1.15;}
+.review-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);column-gap:3rem;margin-top:1.6rem;counter-reset:rv;}
+.review-grid li{counter-increment:rv;display:flex;gap:1rem;align-items:baseline;padding:.85rem 0;border-bottom:1px solid var(--mist);font-size:.9rem;line-height:1.6;color:var(--deep-earth);}
+.review-grid li::before{content:counter(rv,decimal-leading-zero);font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:var(--terra);min-width:1.6rem;flex:0 0 auto;}
+.consult-foot{margin-top:3rem;display:flex;align-items:center;gap:1.5rem 2.5rem;flex-wrap:wrap;}
+.consult-foot p{font-size:.92rem;line-height:1.8;color:var(--deep-earth);max-width:560px;}
+@media (max-width: 1024px){
+  .consult{padding:5rem 3rem;}
+  .consult-header{gap:3rem;}
+  .consult-details{grid-template-columns:1fr 1fr;gap:3rem;}
+  .consult-details .consult-col:first-child{grid-column:1 / -1;}
+  .review-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width: 768px){
+  .consult{padding:4rem 1.6rem;}
+  .consult-header{grid-template-columns:1fr;gap:1.6rem;margin-bottom:2rem;}
+  .consult-offers{grid-template-columns:1fr;}
+  .consult-card{padding:1.8rem 1.5rem;}
+  .consult-price{font-size:2.8rem;}
+  .consult-card .consult-book{align-self:stretch;text-align:center;}
+  .consult-details{grid-template-columns:1fr;gap:2.4rem;margin-top:2.6rem;}
+  .consult-reviews{margin-top:3rem;padding-top:2.4rem;}
+  .consult-reviews h3{font-size:1.7rem;}
+  .review-grid{grid-template-columns:1fr;}
+  .consult-foot{flex-direction:column;align-items:flex-start;gap:1.2rem;}
+  #consultations{scroll-margin-top:calc(var(--mobile-nav-offset) + 1rem);}
+}
 
 /* ══ ABOUT ══ */
 .about{padding:5rem 5rem 2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start;max-width:1440px;margin:0 auto;}
@@ -1205,7 +1288,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
       <span class="marquee-item">Residential Design</span>
       <span class="marquee-item">Space Planning</span>
       <span class="marquee-item">Material Curation</span>
-      <span class="marquee-item">Vastu Consultation</span>
+      <span class="marquee-item">Vastu Compliant</span>
       <span class="marquee-item">Custom Furniture</span>
       <span class="marquee-item">Art Direction</span>
       <span class="marquee-item">Retail Interiors</span>
@@ -1213,7 +1296,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
       <span class="marquee-item">Residential Design</span>
       <span class="marquee-item">Space Planning</span>
       <span class="marquee-item">Material Curation</span>
-      <span class="marquee-item">Vastu Consultation</span>
+      <span class="marquee-item">Vastu Compliant</span>
       <span class="marquee-item">Custom Furniture</span>
       <span class="marquee-item">Art Direction</span>
       <span class="marquee-item">Retail Interiors</span>
@@ -1289,19 +1372,142 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
           <h3>Retail &amp; hospitality</h3>
           <p>Material-rich commercial interiors shaped around how people discover, gather, pause, and remember a place.</p>
         </article>
-        <article class="service-card">
-          <div class="num">04</div>
-          <h3>Vastu consultation</h3>
-          <p>A thoughtful, practical conversation about orientation, balance, and the way your floor plan supports everyday life.</p>
-        </article>
       </div>
       <div class="services-cta">
         <a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Schedule a free 15-min call</a>
-        <a href="https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00" class="btn-text" target="_blank" rel="noopener">Book a 1-hour consultation — $200</a>
+        <a href="#consultations" class="btn-text" onclick="showPage('home','consultations');return false;">Paid consultations &middot; from $199</a>
         <span class="btn-text">Serving the Bay Area · remote and international enquiries welcome</span>
       </div>
     </div>
   </section>
+
+  <!-- Consultations: in-person (San Francisco Bay Area) and online -->
+  <section class="consult" id="consultations">
+    <div class="consult-inner">
+      <div class="consult-header">
+        <div>
+          <p class="section-label">Consultations</p>
+          <h2>One focused hour<br>for your <em>space</em></h2>
+        </div>
+        <p class="consult-lede">For a room that isn't quite working, a plan you'd like checked before you commit, or a renovation question that has you stuck. We work through it together, and you leave knowing exactly what to do next. Not sure which suits you? Start with the free 15-minute call.</p>
+      </div>
+
+      <div class="consult-offers">
+        <article class="consult-card">
+          <p class="consult-kicker">In person &middot; Bay Area</p>
+          <h3>In-home consultation</h3>
+          <p class="consult-price"><small>From</small>$249<span>60 minutes at your home</span></p>
+          <p class="consult-copy">I come to you and we walk the space together. Seeing the light, the scale and how you move through the room means the advice fits the home you actually live in.</p>
+          <div class="consult-calc">
+            <label class="consult-calc-label" for="consultZip">Check your price</label>
+            <div class="consult-calc-row">
+              <input id="consultZip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Your ZIP code" aria-describedby="consultZipResult">
+              <button type="button" class="consult-calc-btn" id="consultZipBtn">Check</button>
+            </div>
+            <p class="consult-calc-result" id="consultZipResult" aria-live="polite">Enter your ZIP code to see your price, with travel included.</p>
+          </div>
+          <div class="consult-areas">
+            <p class="consult-areas-label">Areas I visit</p>
+            <p class="consult-areas-list">San Francisco Bay Area</p>
+          </div>
+          <!-- TODO before launch: replace href with the $249 Stripe payment link -->
+          <a href="#contact" class="btn-primary consult-book" onclick="showPage('home','contact');return false;">Book in person &middot; from $249</a>
+        </article>
+        <article class="consult-card">
+          <p class="consult-kicker">Online &middot; Anywhere</p>
+          <h3>Online consultation</h3>
+          <p class="consult-price">$199<span>60-minute video call</span></p>
+          <p class="consult-copy">Share your photos, plans and ideas, and we work through them on screen together, just as we would in the room.</p>
+          <p class="consult-copy">Ideal for one room, a renovation in progress, or a project outside the Bay Area.</p>
+          <!-- TODO before launch: replace href with the $199 Stripe payment link -->
+          <a href="#contact" class="btn-primary consult-book" onclick="showPage('home','contact');return false;">Book online &middot; $199</a>
+        </article>
+      </div>
+      <p class="consult-note">Both are one-to-one with me. After you book, I'll be in touch within 2 business days to set a time.</p>
+
+      <div class="consult-details">
+        <div class="consult-col">
+          <h4>In your hour</h4>
+          <ul class="consult-list">
+            <li><strong>Your plans and layout</strong>What works, what to move, and what truly fits the room's real size.</li>
+            <li><strong>Your questions</strong>Straight, honest answers on anything you're unsure about.</li>
+            <li><strong>Your choices</strong>Furniture, finishes and colours checked before you buy.</li>
+            <li><strong>The sticking point</strong>The awkward corner, the clash of styles, the renovation hurdle.</li>
+            <li><strong>Your next steps</strong>A clear order of what to do now, and what can wait.</li>
+          </ul>
+        </div>
+        <div class="consult-col">
+          <h4>Before we meet, send me</h4>
+          <ul class="consult-list consult-list-plain">
+            <li>Photos of each wall, taken straight on</li>
+            <li>Rough measurements or a floor plan (a hand sketch is fine)</li>
+            <li>A few images of spaces you're drawn to</li>
+            <li>Pieces or finishes you've chosen or are weighing up</li>
+            <li>Your top questions, so the hour goes where it matters most</li>
+          </ul>
+        </div>
+        <div class="consult-col">
+          <h4>Afterwards</h4>
+          <p class="consult-after">Within 3 business days you'll receive a short written recap: what we decided, quick sketches over your plan where they help, and links to anything I recommend. Something clear to act on, not just a memory of a good conversation.</p>
+        </div>
+      </div>
+
+      <div class="consult-reviews">
+        <p class="consult-reviews-label">Design reviews</p>
+        <h3>What we can look at together</h3>
+        <ol class="review-grid">
+          <li>Floor plan and furniture layout</li>
+          <li>A second opinion on a contractor's, architect's or designer's plan</li>
+          <li>Furniture and product picks, before you buy</li>
+          <li>Colour palette and paint</li>
+          <li>Materials and finishes (tile, stone, wood, fabric)</li>
+          <li>Kitchen layout, cabinetry and finishes</li>
+          <li>Bathroom layout, fixtures and tile</li>
+          <li>Lighting plan and fixtures</li>
+          <li>Storage and built-ins (wardrobes, study, window seats)</li>
+          <li>Pulling mismatched pieces into one cohesive look</li>
+          <li>Styling and finishing touches (art, rugs, accessories)</li>
+          <li>Renovation sticking points</li>
+          <li>Small shop, caf&eacute; or studio spaces</li>
+        </ol>
+      </div>
+
+      <div class="consult-foot">
+        <p>Best for one room or one clear question. Planning a whole home? The hour is a good first step before full design.</p>
+        <a href="https://calendly.com/openstorey-design/30min" class="btn-text" onclick="openCalendly();return false;">Not sure yet? Book a free 15-min call</a>
+      </div>
+    </div>
+  </section>
+  <script>
+  /* In-home consultation price check for the San Francisco Bay Area. Miles are estimated
+     one-way driving miles from the middle of the studio's ZIP area (never a street address);
+     nearby ZIPs all read as 5. Travel beyond 5 miles is added for the round trip, and the total
+     is rounded up to the next $5. */
+  (function(){
+    var BASE=249, RATE=1, FREE_MILES=5;
+    var ZIPS={"94002":["Belmont",36],"94005":["Brisbane",50],"94010":["Burlingame",43],"94014":["Daly City",52],"94015":["Daly City",54],"94019":["Half Moon Bay",44],"94020":["La Honda",28],"94021":["Loma Mar",30],"94022":["Los Altos & Los Altos Hills",21],"94024":["Los Altos & Los Altos Hills",18],"94025":["Menlo Park",27],"94027":["Atherton",29],"94028":["Portola Valley",27],"94030":["Millbrae",46],"94038":["Moss Beach",49],"94040":["Mountain View",19],"94041":["Mountain View",19],"94043":["Mountain View",19],"94044":["Pacifica",51],"94060":["Pescadero",36],"94061":["Redwood City",31],"94062":["Redwood City",33],"94063":["Redwood City",30],"94065":["Redwood City",35],"94066":["San Bruno",49],"94070":["San Carlos",34],"94074":["San Gregorio",35],"94080":["South San Francisco",50],"94085":["Sunnyvale",15],"94086":["Sunnyvale",15],"94087":["Sunnyvale",15],"94089":["Sunnyvale",15],"94101":["San Francisco",56],"94102":["San Francisco",57],"94103":["San Francisco",56],"94104":["San Francisco",57],"94105":["San Francisco",56],"94107":["San Francisco",55],"94108":["San Francisco",57],"94109":["San Francisco",57],"94110":["San Francisco",55],"94111":["San Francisco",57],"94112":["San Francisco",54],"94114":["San Francisco",56],"94115":["San Francisco",58],"94116":["San Francisco",58],"94117":["San Francisco",57],"94118":["San Francisco",59],"94121":["San Francisco",60],"94122":["San Francisco",59],"94123":["San Francisco",59],"94124":["San Francisco",52],"94127":["San Francisco",56],"94128":["San Francisco",46],"94129":["San Francisco",60],"94130":["San Francisco",57],"94131":["San Francisco",56],"94132":["San Francisco",56],"94133":["San Francisco",58],"94134":["San Francisco",53],"94141":["San Francisco",56],"94143":["San Francisco",58],"94158":["San Francisco",55],"94188":["San Francisco",56],"94301":["Palo Alto",25],"94303":["Palo Alto",26],"94304":["Palo Alto",27],"94305":["Stanford",25],"94306":["Palo Alto",23],"94401":["San Mateo",41],"94402":["San Mateo",40],"94403":["San Mateo",38],"94404":["San Mateo",37],"94501":["Alameda",50],"94502":["Alameda",46],"94503":["American Canyon",79],"94505":["Discovery Bay",53],"94506":["Danville",46],"94507":["Alamo",49],"94508":["Angwin",115],"94509":["Antioch",59],"94510":["Benicia",69],"94512":["Birds Landing",72],"94513":["Brentwood",55],"94514":["Byron",47],"94515":["Calistoga",119],"94517":["Clayton",53],"94518":["Concord",57],"94519":["Concord",59],"94520":["Concord",60],"94521":["Concord",57],"94523":["Pleasant Hill",58],"94525":["Crockett",69],"94526":["Danville",45],"94530":["El Cerrito",61],"94531":["Antioch",57],"94533":["Fairfield",83],"94534":["Fairfield",82],"94535":["Travis AFB",82],"94536":["Fremont",26],"94538":["Fremont",23],"94539":["Fremont",21],"94541":["Hayward",37],"94542":["Hayward",34],"94544":["Hayward",33],"94545":["Hayward",34],"94546":["Castro Valley",38],"94547":["Hercules",67],"94549":["Lafayette",54],"94550":["Livermore",33],"94551":["Livermore",39],"94552":["Castro Valley",38],"94553":["Martinez",62],"94555":["Fremont",28],"94556":["Moraga",50],"94558":["Napa",101],"94559":["Napa",89],"94560":["Newark",25],"94561":["Oakley",60],"94563":["Orinda",54],"94564":["Pinole",67],"94565":["Pittsburg",60],"94566":["Pleasanton",32],"94567":["Pope Valley",117],"94568":["Dublin",37],"94571":["Rio Vista",74],"94572":["Rodeo",68],"94574":["St. Helena",110],"94575":["Moraga",42],"94576":["Deer Park",113],"94577":["San Leandro",42],"94578":["San Leandro",40],"94579":["San Leandro",40],"94580":["San Lorenzo",38],"94582":["San Ramon",40],"94583":["San Ramon",40],"94585":["Suisun City",73],"94586":["Sunol",28],"94587":["Union City",29],"94588":["Pleasanton",34],"94589":["Vallejo",78],"94590":["Vallejo",74],"94591":["Vallejo",72],"94592":["Vallejo",74],"94595":["Walnut Creek",52],"94596":["Walnut Creek",54],"94597":["Walnut Creek",55],"94598":["Walnut Creek",54],"94599":["Yountville",99],"94601":["Oakland",49],"94602":["Oakland",50],"94603":["Oakland",44],"94605":["Oakland",46],"94606":["Oakland",51],"94607":["Oakland",53],"94608":["Emeryville",55],"94609":["Oakland",54],"94610":["Oakland",52],"94611":["Oakland",54],"94612":["Oakland",52],"94615":["Oakland",53],"94617":["Oakland",52],"94618":["Oakland",54],"94619":["Oakland",48],"94621":["Oakland",46],"94702":["Berkeley",57],"94703":["Berkeley",56],"94704":["Berkeley",56],"94705":["Berkeley",55],"94706":["Albany",59],"94707":["Berkeley",59],"94708":["Berkeley",58],"94709":["Berkeley",57],"94710":["Berkeley",58],"94801":["Richmond",65],"94803":["El Sobrante",65],"94804":["Richmond",63],"94805":["Richmond",64],"94806":["San Pablo",66],"94850":["Richmond",64],"94901":["San Rafael",73],"94903":["San Rafael",80],"94904":["Greenbrae",72],"94920":["Belvedere Tiburon",65],"94922":["Bodega",116],"94923":["Bodega Bay",118],"94924":["Bolinas",77],"94925":["Corte Madera",70],"94928":["Rohnert Park",105],"94930":["Fairfax",77],"94931":["Cotati",104],"94937":["Inverness",98],"94939":["Larkspur",72],"94940":["Marshall",102],"94941":["Mill Valley",69],"94945":["Novato",85],"94946":["Nicasio",86],"94947":["Novato",84],"94949":["Novato",80],"94951":["Penngrove",101],"94952":["Petaluma",97],"94954":["Petaluma",95],"94956":["Point Reyes Station",92],"94960":["San Anselmo",76],"94965":["Sausalito",65],"94970":["Stinson Beach",74],"94972":["Valley Ford",112],"94974":["San Quentin",70],"94999":["Petaluma",98],"95008":["Campbell",8],"95014":["Cupertino",15],"95020":["Gilroy",28],"95030":["Los Gatos & Monte Sereno",11],"95032":["Los Gatos",9],"95035":["Milpitas",13],"95037":["Morgan Hill",17],"95046":["San Martin",22],"95050":["Santa Clara",10],"95051":["Santa Clara",12],"95054":["Santa Clara",13],"95070":["Saratoga",13],"95101":["San Jose",10],"95110":["San Jose",7],"95111":["San Jose",5],"95112":["San Jose",7],"95113":["San Jose",6],"95116":["San Jose",6],"95117":["San Jose",9],"95118":["San Jose",5],"95119":["San Jose",5],"95120":["San Jose",6],"95121":["San Jose",5],"95122":["San Jose",5],"95123":["San Jose",5],"95124":["San Jose",7],"95125":["San Jose",5],"95126":["San Jose",7],"95127":["San Jose",7],"95128":["San Jose",8],"95129":["San Jose",12],"95130":["San Jose",10],"95131":["San Jose",9],"95132":["San Jose",10],"95133":["San Jose",8],"95134":["San Jose",13],"95135":["San Jose",5],"95136":["San Jose",5],"95138":["San Jose",5],"95139":["San Jose",6],"95140":["Mount Hamilton",12],"95141":["San Jose",7],"95148":["San Jose",5],"95401":["Santa Rosa",114],"95403":["Santa Rosa",116],"95404":["Santa Rosa",112],"95405":["Santa Rosa",111],"95407":["Santa Rosa",111],"95409":["Santa Rosa",111],"95412":["Annapolis",154],"95421":["Cazadero",141],"95425":["Cloverdale",147],"95436":["Forestville",123],"95439":["Fulton",118],"95441":["Geyserville",138],"95442":["Glen Ellen",101],"95444":["Graton",117],"95446":["Guerneville",127],"95448":["Healdsburg",130],"95450":["Jenner",135],"95452":["Kenwood",105],"95462":["Monte Rio",126],"95465":["Occidental",121],"95472":["Sebastopol",114],"95476":["Sonoma",93],"95492":["Windsor",123],"95620":["Dixon",96],"95687":["Vacaville",89],"95688":["Vacaville",92]};
+    var input=document.getElementById('consultZip');
+    var btn=document.getElementById('consultZipBtn');
+    var out=document.getElementById('consultZipResult');
+    if(!input||!out) return;
+    function money(n){ return '$'+n.toLocaleString('en-US'); }
+    function check(){
+      var zip=(input.value||'').replace(/\D/g,'').slice(0,5);
+      if(zip.length!==5){ out.textContent='Please enter a 5-digit ZIP code.'; return; }
+      var row=ZIPS[zip];
+      if(!row){ out.textContent='That ZIP is outside the Bay Area. Send an enquiry and I\u2019ll let you know if I can come, and what it would cost.'; return; }
+      var fee=Math.max(0, row[1]-FREE_MILES)*2*RATE;
+      var total=fee ? Math.ceil((BASE+fee)/5)*5 : BASE;
+      out.textContent=row[0]+' ('+zip+'). ';
+      var b=document.createElement('strong'); b.textContent='Your price: '+money(total);
+      out.appendChild(b);
+      out.appendChild(document.createTextNode(', travel included. Enter this amount when you book.'));
+    }
+    if(btn) btn.addEventListener('click', check);
+    input.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); check(); } });
+    input.addEventListener('input', function(){ if((input.value||'').replace(/\D/g,'').length===5) check(); });
+  })();
+  </script>
 
   <!-- About -->
   <section class="about" id="about">
@@ -1637,7 +1843,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         </details>
         <details class="faq-item">
           <summary>What kinds of spaces do you design?</summary>
-          <p class="faq-answer">Residential interiors, single-room projects, space planning, boutique retail and hospitality, thoughtful commercial spaces, material curation, and Vastu consultation.</p>
+          <p class="faq-answer">Residential interiors, single-room projects, space planning, boutique retail and hospitality, thoughtful commercial spaces, and material curation.</p>
         </details>
         <details class="faq-item">
           <summary>What happens in the free 15-minute call?</summary>
@@ -1645,7 +1851,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         </details>
         <details class="faq-item">
           <summary>How do I get started?</summary>
-          <p class="faq-answer">Book a free 15-minute consultation, or send an enquiry if you would rather share the details in writing first. Every project begins with a clear brief and an honest conversation. After the free call, you can book a 1-hour paid follow-up consultation for $200.</p>
+          <p class="faq-answer">Book a free 15-minute consultation, or send an enquiry if you would rather share the details in writing first. Every project begins with a clear brief and an honest conversation. If you would like to go deeper, book a 60-minute online consultation ($199) or an in-home consultation in the San Francisco Bay Area (from $249).</p>
         </details>
         <details class="faq-item">
           <summary>Where is Open Storey based, and which areas do you serve?</summary>
@@ -1653,10 +1859,10 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         </details>
         <details class="faq-item">
           <summary>How much does a consultation cost?</summary>
-          <p class="faq-answer">The first 15-minute call is free. If you would like to go deeper, a 1-hour design consultation is $200, booked and paid online.</p>
+          <p class="faq-answer">The first 15-minute call is free. A 60-minute online consultation is $199. A 60-minute in-home consultation in the San Francisco Bay Area starts at $249, depending on where you live. Both include a short written recap afterwards.</p>
         </details>
       </div>
-      <div class="faq-cta"><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a> <a href="https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00" class="btn-text" target="_blank" rel="noopener">Book a 1-hour consultation — $200</a></div>
+      <div class="faq-cta"><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a> <a href="#consultations" class="btn-text" onclick="showPage('home','consultations');return false;">Paid consultations &middot; from $199</a></div>
     </div>
   </section>
 
@@ -1667,7 +1873,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
     <div class="contact-left">
       <p class="section-label reveal">Get in Touch</p>
       <h2 class="reveal rd1">Let's begin<br>your <em>project</em></h2>
-      <p class="contact-desc reveal rd2">Open Storey takes on a limited number of new projects each year. If you're considering a redesign — residential or boutique commercial — an initial conversation is always a good place to start. Begin with a free 15-minute call, then book a 1-hour paid follow-up consultation for $200 if you'd like to go deeper.</p>
+      <p class="contact-desc reveal rd2">Open Storey takes on a limited number of new projects each year. If you're considering a redesign — residential or boutique commercial — an initial conversation is always a good place to start. Begin with a free 15-minute call, then book a paid online ($199) or in-home (from $249) consultation if you'd like to go deeper.</p>
       <div class="contact-details reveal rd3">
         <div class="contact-item"><span class="contact-label">Studio</span><span class="contact-value">San Francisco Bay Area<br>California</span></div>
         <div class="contact-item"><span class="contact-label">Email</span><span class="contact-value"><a href="mailto:hello@openstorey.design">hello@openstorey.design</a></span></div>
@@ -1682,7 +1888,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         <select id="cf-type" name="project_type"><option value="" disabled selected>Select a category</option><option>Residential – Full Design</option><option>Residential – Single Room</option><option>Boutique Commercial</option><option>Consultation Only</option><option>International Project</option></select>
       </div>
       <div class="form-field"><label for="cf-msg">Tell me about your space</label><textarea id="cf-msg" name="message" placeholder="Location, size, timeline, and what you're hoping for…"></textarea></div>
-      <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a><a href="https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00" class="btn-text" target="_blank" rel="noopener">Book a 1-hour consultation — $200</a><span class="form-note" id="form-status">Response within 2 business days</span></div>
+      <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free 15-min call</a><a href="#consultations" class="btn-text" onclick="showPage('home','consultations');return false;">Paid consultations &middot; from $199</a><span class="form-note" id="form-status">Response within 2 business days</span></div>
     </div>
   </section>
 
