@@ -26,7 +26,7 @@
 
 ## About the designer
 
-- Swatika Upendran, founder and interior designer: https://openstorey.design/swatika.html
+- Swatika Upendran, founder and interior designer: https://openstorey.design/#about
 - Educated in Chennai, Barcelona and San Francisco
 - Experience spans luxury residences, cinemas, boutique retail, hospitality and large corporate interiors for brands including Cisco Systems, Target and Intuit
 - Work across three countries, more than 10 years of practice and more than 20 projects
@@ -34,6 +34,5 @@
 ## Pages
 
 - [Home, portfolio, services and FAQ](https://openstorey.design/): studio overview, residential portfolio, process, services, questions and contact
-- [Swatika Upendran](https://openstorey.design/swatika.html): the founder's story, services and experience
 - [Disclosure](https://openstorey.design/disclosure.html): affiliate and editorial disclosure
 - [Pinterest](https://in.pinterest.com/openstorey/): the studio's inspiration boards
