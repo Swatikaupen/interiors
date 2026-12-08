@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://openstorey.design/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://openstorey.design/assets/images/home-hero.jpg</image:loc></image:image>
@@ -35,7 +35,19 @@
   </url>
   <url>
     <loc>https://openstorey.design/disclosure.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://openstorey.design/terms.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://openstorey.design/privacy.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
