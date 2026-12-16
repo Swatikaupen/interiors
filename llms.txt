@@ -1,6 +1,6 @@
 # Open Storey
 
-> Open Storey (OpenStorey LLC) is an interior design studio in the San Francisco Bay Area, California, founded and led by interior designer Swatika Upendran. The studio designs homes, single rooms, boutique retail, hospitality and thoughtful commercial spaces, where the sensory richness of South India meets the quiet precision of contemporary California design. It works with clients across the Bay Area and welcomes remote and international projects. Every project starts with a free 15-minute call.
+> Open Storey (OpenStorey LLC) is a boutique luxury interior design studio in the San Francisco Bay Area, California, founded and led by founder and principal designer Swatika Upendran. The studio creates bespoke private residences and boutique hospitality and retail interiors, where contemporary minimalism meets the heritage craft of India, such as jali lattice, carved stone, hand-loomed textiles and inlaid wood. It accepts a limited number of commissions each year across the Bay Area, with selected remote and international projects. Every project begins with a complimentary 15-minute introductory call.
 
 ## Who it is for
 
@@ -11,7 +11,7 @@
 
 ## Services
 
-- Residential interiors: whole-home and single-room design for spaces that feel personal, layered and easy to live in
+- Private residences: whole-home and single-room commissions for homes that feel personal, layered and calm
 - Space planning: clearer layouts and better flow, whether renovating or starting fresh
 - Retail and hospitality interiors: material-rich commercial spaces shaped around how people discover, gather, pause and remember a place
 - Material curation, lighting, finishes and object curation brought together as one interior
@@ -19,15 +19,14 @@
 
 ## How to book
 
-- Free 15-minute call (space, goals, location, rough timeline, and whether the studio is a good fit): https://calendly.com/openstorey-design/30min
-- 1-hour design consultation, $200, booked and paid online: https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00
+- Complimentary 15-minute introductory call (space, how it should feel, location, timeline, and whether the studio is the right fit): https://calendly.com/openstorey-design/30min
 - Written enquiry: hello@openstorey.design, or the enquiry form at https://openstorey.design/#contact
 - Studio hours: Monday to Friday, 11am to 7pm Pacific time
 
 ## About the designer
 
-- Swatika Upendran, founder and interior designer: https://openstorey.design/#about
-- Educated in Chennai, Barcelona and San Francisco
+- Swatika Upendran, founder and principal designer: https://openstorey.design/#about
+- Educated in Chennai, Barcelona and San Francisco, with master's degrees in retail space design (Elisava, Barcelona) and human-computer interaction (California College of the Arts)
 - Experience spans luxury residences, cinemas, boutique retail, hospitality and large corporate interiors for brands including Cisco Systems, Target and Intuit
 - Work across three countries, more than 10 years of practice and more than 20 projects
 
