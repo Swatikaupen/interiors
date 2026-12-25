@@ -19,8 +19,9 @@
 
 ## How to book
 
-- Free 15-minute call (space, goals, location, rough timeline, and whether the studio is a good fit): https://calendly.com/openstorey-design/30min
-- 1-hour design consultation, $200, booked and paid online: https://buy.stripe.com/aFa7sK64Ec4d1xEaD45Vu00
+- Free 15-minute call (space, goals, location, rough timeline, and whether the studio is a good fit): https://cal.com/openstoreydesign/discovery-call
+- 1-hour online design consultation by video call, $199, booked and paid online: https://cal.com/openstoreydesign/online-consultation
+- 1-hour in-person consultation at your property (Bay Area, weekdays and Saturdays), $299, booked and paid online: https://cal.com/openstoreydesign/in-person-consultation
 - Written enquiry: hello@openstorey.design, or the enquiry form at https://openstorey.design/#contact
 - Studio hours: Monday to Friday, 11am to 7pm Pacific time
 

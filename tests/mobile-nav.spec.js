@@ -118,30 +118,30 @@ test.describe('Open Storey — navigation, mobile menu & SEO', () => {
     expect(faq.mainEntity).toHaveLength(4);
   });
 
-  test('preserves campaign attribution when opening Calendly', async ({ page }) => {
+  test('preserves campaign attribution when opening Cal.com', async ({ page }) => {
     await page.goto('/?utm_source=instagram&utm_medium=reel&utm_campaign=launch', {
       waitUntil: 'domcontentloaded',
     });
-    const calendlyUrl = await page.evaluate(() => window.openStoreyCalendlyUrl());
-    expect(calendlyUrl).toContain('utm_source=instagram');
-    expect(calendlyUrl).toContain('utm_medium=reel');
-    expect(calendlyUrl).toContain('utm_campaign=launch');
+    const bookingUrl = await page.evaluate(() => window.openStoreyBookingUrl());
+    expect(bookingUrl).toContain('utm_source=instagram');
+    expect(bookingUrl).toContain('utm_medium=reel');
+    expect(bookingUrl).toContain('utm_campaign=launch');
   });
 
   test('contact section offers a direct tracked booking CTA', async ({ page }) => {
     await page.goto('/?utm_source=linkedin&utm_medium=post&utm_campaign=launch', {
       waitUntil: 'domcontentloaded',
     });
-    const cta = page.locator('#contact a[href="https://calendly.com/openstorey-design/30min"]');
+    const cta = page.locator('#contact a[href="https://cal.com/openstoreydesign/discovery-call"]');
     await expect(cta).toContainText(/book a free 15-min call/i);
-    await expect(cta).toHaveAttribute('onclick', /openCalendly/);
+    await expect(cta).toHaveAttribute('onclick', /openBooking/);
   });
 
   test('hero exposes a direct booking CTA', async ({ page }) => {
     await page.goto('/', { waitUntil: 'domcontentloaded' });
-    const cta = page.locator('.hero-cta a[href="https://calendly.com/openstorey-design/30min"]');
+    const cta = page.locator('.hero-cta a[href="https://cal.com/openstoreydesign/discovery-call"]');
     await expect(cta).toContainText(/book a free 15-min call/i);
-    await expect(cta).toHaveAttribute('onclick', /openCalendly/);
+    await expect(cta).toHaveAttribute('onclick', /openBooking/);
   });
 
   test('FAQ answers Bay Area, remote, and booking questions', async ({ page }) => {
