@@ -1134,7 +1134,7 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 <!-- Cal.com booking embed begin -->
 <style>
 .booking{margin-top:3.5rem;}
-.booking-grid{grid-template-columns:repeat(3,1fr);}
+.booking-grid{grid-template-columns:repeat(2,1fr);max-width:900px;}
 .book-card{display:flex;flex-direction:column;}
 .service-card p.book-meta{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);margin-bottom:1rem;}
 .service-card p.book-price{font-size:1.45rem;line-height:1.2;color:var(--ink);margin:1.2rem 0 1.5rem;}
@@ -1325,13 +1325,6 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
         <p class="section-label">Consultations</p>
         <div class="services-grid booking-grid">
         <article class="service-card book-card">
-          <p class="book-meta">15 minutes · By phone</p>
-          <h3>Free discovery call</h3>
-          <p>A first conversation about your space, how you would like it to feel and your timeline, and whether Open Storey is the right fit.</p>
-          <p class="book-price">Free</p>
-          <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
-        </article>
-        <article class="service-card book-card">
           <p class="book-meta">60 minutes · Video call</p>
           <h3>Online consultation</h3>
           <p>Focused, one-to-one design advice for your space, wherever you are in the world.</p>
@@ -1346,7 +1339,10 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
           <a href="https://cal.com/openstoreydesign/in-person-consultation" class="btn-primary" onclick="openBooking('in-person-consultation');return false;">Book in-person consultation</a>
         </article>
         </div>
-        <p class="booking-note">Bay Area studio · remote and international commissions welcome</p>
+        <div class="services-cta">
+          <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
+          <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
+        </div>
       </div>
     </div>
   </section>
