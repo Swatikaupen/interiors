@@ -77,16 +77,30 @@
       "makesOffer": [
         {
           "@type": "Offer",
-          "name": "Free discovery call",
+          "name": "Free discovery call (15 minutes, by phone)",
           "price": "0",
           "priceCurrency": "USD",
-          "url": "https://calendly.com/openstorey-design/30min"
+          "url": "https://cal.com/openstoreydesign/discovery-call"
+        },
+        {
+          "@type": "Offer",
+          "name": "Online design consultation (60 minutes, video call)",
+          "price": "199",
+          "priceCurrency": "USD",
+          "url": "https://cal.com/openstoreydesign/online-consultation"
+        },
+        {
+          "@type": "Offer",
+          "name": "In-person design consultation (60 minutes, at your property)",
+          "price": "299",
+          "priceCurrency": "USD",
+          "url": "https://cal.com/openstoreydesign/in-person-consultation"
         }
       ],
       "potentialAction": {
         "@type": "ReserveAction",
         "name": "Book a free discovery call",
-        "target": "https://calendly.com/openstorey-design/30min"
+        "target": "https://cal.com/openstoreydesign/discovery-call"
       }
     },
     {
@@ -560,7 +574,7 @@ footer{background:var(--deep);padding:2.8rem 5rem;display:flex;justify-content:s
   body { cursor: auto; }
   a, button { cursor: pointer; }
   body.menu-open { overflow: hidden; }
-  body.menu-open .calendly-badge-widget { opacity: 0; pointer-events: none; }
+  body.menu-open cal-floating-button { opacity: 0; pointer-events: none; }
   /* Nav — hamburger */
   nav {
     position: fixed;
@@ -622,7 +636,7 @@ footer{background:var(--deep);padding:2.8rem 5rem;display:flex;justify-content:s
     display: block; padding: 1.2rem .1rem; font-size: .85rem;
     letter-spacing: .18em; color: var(--ink);
   }
-  /* Free-call CTA pinned inside the mobile menu (Calendly badge is hidden while open) */
+  /* Free-call CTA pinned inside the mobile menu (booking button is hidden while open) */
   .nav-links.open .nav-cta-mobile { display: block; border: none !important; margin-top: 1.6rem; }
   .nav-links.open .nav-cta-mobile a {
     display: block; text-align: center; padding: 1.15rem 1.5rem;
@@ -989,10 +1003,6 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 
 
 
-@media (max-width: 768px) {
-  .calendly-section { padding: 4rem 0 0; }
-  .calendly-section-header { padding: 0 1.6rem; }
-}
 
 
 /* Notable Projects in About */
@@ -1121,24 +1131,37 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 .sb-city .sb-label{margin-top:0;white-space:nowrap;}
 @media (max-width:768px){.stats-band > div.sb-cities-cell{grid-column:1/-1;border-right:none!important;border-bottom:none!important;}.sb-cities{justify-content:space-around;gap:1rem;}.sb-city svg{width:42px;height:42px;}}
 </style>
-<!-- Calendly badge widget begin -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<!-- Cal.com booking embed begin -->
+<style>
+.booking{margin-top:3.5rem;}
+.booking-grid{grid-template-columns:repeat(3,1fr);}
+.book-card{display:flex;flex-direction:column;}
+.service-card p.book-meta{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);margin-bottom:1rem;}
+.service-card p.book-price{font-size:1.45rem;line-height:1.2;color:var(--ink);margin:1.2rem 0 1.5rem;}
+.book-card .btn-primary{margin-top:auto;align-self:flex-start;}
+.booking-note{margin-top:1.5rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);}
+@media (max-width:768px){.booking-grid{grid-template-columns:1fr;}.booking{margin-top:2.5rem;}}
+</style>
 <script type="text/javascript">
-function openStoreyCalendlyUrl(){
-  var url=new URL('https://calendly.com/openstorey-design/30min');
-  url.searchParams.set('text_color','f5f0e8');
-  url.searchParams.set('primary_color','c4724a');
+(function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", { origin: "https://cal.com" });
+// Cal.com booking link, keeping any campaign (UTM) values from the page address
+function openStoreyBookingPath(slug){
+  var path='openstoreydesign/'+(slug||'discovery-call');
   var params=new URLSearchParams(window.location.search);
+  var keep=new URLSearchParams();
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(key){
     var value=params.get(key);
-    if(value) url.searchParams.set(key,value);
+    if(value) keep.set(key,value);
   });
-  return url.toString();
+  var q=keep.toString();
+  return q?path+'?'+q:path;
 }
-window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyUrl(), text: 'Book a free discovery call', color: '#c4724a', textColor: '#f5f0e8', branding: false }); }
+function openStoreyBookingUrl(slug){ return 'https://cal.com/'+openStoreyBookingPath(slug); }
+Cal("floatingButton", { calLink: openStoreyBookingPath('discovery-call'), buttonText: "Book a free discovery call", buttonColor: "#c4724a", buttonTextColor: "#f5f0e8", hideButtonIcon: true });
+Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTypeDetails: false, layout: "month_view" });
 </script>
-<!-- Calendly badge widget end -->
+<!-- Cal.com booking embed end -->
 </head>
 <body>
 
@@ -1173,7 +1196,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
     <li><a href="#" onclick="showPage('home','portfolio');return false;">Portfolio</a></li>
     <li><a href="#" onclick="showPage('home','contact');return false;">Contact</a></li>
     <li class="nav-private"><a href="#" onclick="showPage('confidential');return false;">Private</a></li>
-    <li class="nav-cta-mobile"><a href="#" onclick="openCalendly();return false;">Book a free discovery call</a></li>
+    <li class="nav-cta-mobile"><a href="#" onclick="openBooking();return false;">Book a free discovery call</a></li>
   </ul>
 </nav>
 
@@ -1191,7 +1214,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         <p class="hero-sub">Bespoke residences and boutique hospitality interiors, where contemporary restraint meets the heritage craft of India: carved jali, hand-loomed textiles, stone and inlaid wood.</p>
         <div class="hero-cta">
           <a href="#" class="btn-primary" onclick="showPage('home','portfolio');return false;">View the Portfolio</a>
-          <a href="https://calendly.com/openstorey-design/30min" class="btn-text" style="color:rgba(250,248,244,.7);border-bottom-color:rgba(250,248,244,.3);" onclick="openCalendly();return false;">Book a free discovery call</a>
+          <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-text" style="color:rgba(250,248,244,.7);border-bottom-color:rgba(250,248,244,.3);" onclick="openBooking();return false;">Book a free discovery call</a>
         </div>
       </div>
     </div>
@@ -1298,9 +1321,32 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
           <p>A considered review of orientation and balance, so your floor plan supports everyday life as gracefully as it looks.</p>
         </article>
       </div>
-      <div class="services-cta">
-        <a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free discovery call</a>
-        <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
+      <div class="booking" id="book">
+        <p class="section-label">Consultations</p>
+        <div class="services-grid booking-grid">
+        <article class="service-card book-card">
+          <p class="book-meta">15 minutes · By phone</p>
+          <h3>Free discovery call</h3>
+          <p>A first conversation about your space, how you would like it to feel and your timeline, and whether Open Storey is the right fit.</p>
+          <p class="book-price">Free</p>
+          <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
+        </article>
+        <article class="service-card book-card">
+          <p class="book-meta">60 minutes · Video call</p>
+          <h3>Online consultation</h3>
+          <p>Focused, one-to-one design advice for your space, wherever you are in the world.</p>
+          <p class="book-price">$199</p>
+          <a href="https://cal.com/openstoreydesign/online-consultation" class="btn-primary" onclick="openBooking('online-consultation');return false;">Book online consultation</a>
+        </article>
+        <article class="service-card book-card">
+          <p class="book-meta">60 minutes · At your property</p>
+          <h3>In-person consultation</h3>
+          <p>A visit to walk through your space together and talk through what it could become, in the San Francisco Bay Area.</p>
+          <p class="book-price">$299</p>
+          <a href="https://cal.com/openstoreydesign/in-person-consultation" class="btn-primary" onclick="openBooking('in-person-consultation');return false;">Book in-person consultation</a>
+        </article>
+        </div>
+        <p class="booking-note">Bay Area studio · remote and international commissions welcome</p>
       </div>
     </div>
   </section>
@@ -1608,14 +1654,14 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
         </details>
         <details class="faq-item">
           <summary>How do I begin?</summary>
-          <p class="faq-answer">Book a free discovery call, or send an enquiry if you would rather share the details in writing first. Every commission begins with a clear brief and an honest conversation.</p>
+          <p class="faq-answer">Book a free discovery call, or send an enquiry if you would rather share the details in writing first. If you already know what you need, you can book a 60-minute consultation directly: $199 by video call, or $299 in person at your property. Every commission begins with a clear brief and an honest conversation.</p>
         </details>
         <details class="faq-item">
           <summary>Where is Open Storey based, and which areas do you serve?</summary>
           <p class="faq-answer">The studio is in the San Francisco Bay Area, California. We take on residences and boutique commercial spaces across the Bay Area, with selected projects elsewhere in the United States and internationally, supported by remote consultations.</p>
         </details>
       </div>
-      <div class="faq-cta"><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free discovery call</a></div>
+      <div class="faq-cta"><a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking();return false;">Book a free discovery call</a></div>
     </div>
   </section>
 
@@ -1642,7 +1688,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
       </div>
       <div class="form-field"><label for="cf-msg">Tell us about your space</label><textarea id="cf-msg" name="message" placeholder="Location, scale, timeline and how you would like it to feel…"></textarea></div>
       <input type="text" name="_honey" id="cf-honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-      <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><a href="https://calendly.com/openstorey-design/30min" class="btn-primary" onclick="openCalendly();return false;">Book a free discovery call</a><span class="form-note" id="form-status">Response within 2 business days</span></div>
+      <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking();return false;">Book a free discovery call</a><span class="form-note" id="form-status">Response within 2 business days</span></div>
       <p class="form-privacy-note">We use your enquiry details to respond and discuss your project. See our <a href="privacy.html">Privacy Policy</a>.</p>
     </div>
   </section>
@@ -1653,7 +1699,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
 <footer>
     <span class="footer-copy">© 2026 OpenStorey · Swatika Upendran. All rights reserved.</span>
     <div class="footer-social">
-      <a href="https://calendly.com/openstorey-design/30min" onclick="openCalendly();return false;">Book a free discovery call</a>
+      <a href="https://cal.com/openstoreydesign/discovery-call" onclick="openBooking();return false;">Book a free discovery call</a>
       <a href="mailto:hello@openstorey.design">Email the studio</a>
       <a href="https://in.pinterest.com/openstorey/" target="_blank" rel="noopener">Pinterest</a>
       <a href="disclosure.html">Disclosure</a>
@@ -1683,7 +1729,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
   </div>
   <footer>
     <span class="footer-copy">© 2026 OpenStorey · Swatika Upendran. All rights reserved.</span>
-    <div class="footer-social"><a href="https://calendly.com/openstorey-design/30min" onclick="openCalendly();return false;">Book a free discovery call</a><a href="mailto:hello@openstorey.design">Email the studio</a><a href="https://in.pinterest.com/openstorey/" target="_blank" rel="noopener">Pinterest</a><a href="disclosure.html">Disclosure</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div>
+    <div class="footer-social"><a href="https://cal.com/openstoreydesign/discovery-call" onclick="openBooking();return false;">Book a free discovery call</a><a href="mailto:hello@openstorey.design">Email the studio</a><a href="https://in.pinterest.com/openstorey/" target="_blank" rel="noopener">Pinterest</a><a href="disclosure.html">Disclosure</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div>
   </footer>
 </div>
 
@@ -1834,14 +1880,14 @@ function toggleMenu(){
   if(!menu) return;
   setMenuState(!menu.classList.contains('open'));
 }
-// Open the Calendly "free discovery call" popup (used by the in-menu CTA)
-function openCalendly(){
-  var calendlyUrl=openStoreyCalendlyUrl();
+// Open a Cal.com booking popup (free discovery call by default); falls back to the booking page
+function openBooking(slug){
+  slug=slug||'discovery-call';
   try{ setMenuState(false); }catch(e){}
-  if(window.Calendly&&Calendly.initPopupWidget){
-    Calendly.initPopupWidget({url:calendlyUrl});
+  if(window.Cal&&window.Cal.loaded){
+    Cal("modal",{calLink:openStoreyBookingPath(slug)});
   }else{
-    window.open(calendlyUrl,'_blank','noopener');
+    window.open(openStoreyBookingUrl(slug),'_blank','noopener');
   }
 }
 // Close menu on nav link click
