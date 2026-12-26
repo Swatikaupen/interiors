@@ -204,7 +204,6 @@ nav.scrolled{background:rgba(250,248,244,.95);backdrop-filter:blur(16px);box-sha
 .nav-links a{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);text-decoration:none;position:relative;transition:color .3s;}
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--terra);transition:width .4s;}
 .nav-links a:hover::after{width:100%;}
-.nav-private a{color:var(--terra) !important;}
 .nav-cta-mobile{display:none;}
 
 /* PAGE SYSTEM */
@@ -235,6 +234,7 @@ h2 em{font-style:italic;color:var(--terra);}
 /* Hero title: closest free match to The Seasons (paid); The Seasons is used first if a web licence is added */
 .hero-title{font-family:'The Seasons','Gilda Display',Georgia,serif;font-weight:400;letter-spacing:-.005em;line-height:1.06;}
 .hero-title em{font-family:inherit;font-style:normal;}
+.hero-title .caps-tight{letter-spacing:-.04em;}
 .hero-row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:2.5rem;opacity:0;animation:fadeUp 1s .95s forwards;}
 .hero-sub{font-size:.87rem;line-height:1.95;color:rgba(250,248,244,.64);max-width:430px;}
 .hero-cta{display:flex;gap:1.5rem;align-items:center;}
@@ -1172,7 +1172,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
     <li><a href="#" onclick="showPage('home','services');return false;">Services</a></li>
     <li><a href="#" onclick="showPage('home','portfolio');return false;">Portfolio</a></li>
     <li><a href="#" onclick="showPage('home','contact');return false;">Contact</a></li>
-    <li class="nav-private"><a href="#" onclick="showPage('confidential');return false;">Private &#128274;</a></li>
+    <li class="nav-private"><a href="#" onclick="showPage('confidential');return false;">Private</a></li>
     <li class="nav-cta-mobile"><a href="#" onclick="openCalendly();return false;">Book a free discovery call</a></li>
   </ul>
 </nav>
@@ -1186,7 +1186,7 @@ window.onload = function() { Calendly.initBadgeWidget({ url: openStoreyCalendlyU
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <p class="hero-eyebrow">Boutique Interior Design Studio · San Francisco Bay Area</p>
-      <h1 class="hero-title">Where LIVING<br>meets <em>ART</em></h1>
+      <h1 class="hero-title">Where <span class="caps-tight">LIVING</span><br>meets <em class="caps-tight">ART</em></h1>
       <div class="hero-row">
         <p class="hero-sub">Bespoke residences and boutique hospitality interiors, where contemporary restraint meets the heritage craft of India: carved jali, hand-loomed textiles, stone and inlaid wood.</p>
         <div class="hero-cta">
