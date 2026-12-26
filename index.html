@@ -1133,14 +1133,15 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 </style>
 <!-- Cal.com booking embed begin -->
 <style>
-.booking{margin-top:3.5rem;}
+.booking-section{padding:5rem 5rem;background:var(--warm);}
+.booking{max-width:1100px;margin:0 auto;}
 .booking-grid{grid-template-columns:repeat(2,1fr);max-width:900px;}
 .book-card{display:flex;flex-direction:column;}
 .service-card p.book-meta{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);margin-bottom:1rem;}
 .service-card p.book-price{font-size:1.45rem;line-height:1.2;color:var(--ink);margin:1.2rem 0 1.5rem;}
 .book-card .btn-primary{margin-top:auto;align-self:flex-start;}
 .booking-note{margin-top:1.5rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);}
-@media (max-width:768px){.booking-grid{grid-template-columns:1fr;}.booking{margin-top:2.5rem;}}
+@media (max-width:768px){.booking-grid{grid-template-columns:1fr;}.booking-section{padding:4rem 1.6rem;}}
 </style>
 <script type="text/javascript">
 (function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
@@ -1320,29 +1321,6 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
           <h3>Vastu consultation</h3>
           <p>A considered review of orientation and balance, so your floor plan supports everyday life as gracefully as it looks.</p>
         </article>
-      </div>
-      <div class="booking" id="book">
-        <p class="section-label">Consultations</p>
-        <div class="services-grid booking-grid">
-        <article class="service-card book-card">
-          <p class="book-meta">60 minutes · Video call</p>
-          <h3>Online consultation</h3>
-          <p>Focused, one-to-one design advice for your space, wherever you are in the world.</p>
-          <p class="book-price">$199</p>
-          <a href="https://cal.com/openstoreydesign/online-consultation" class="btn-primary" onclick="openBooking('online-consultation');return false;">Book online consultation</a>
-        </article>
-        <article class="service-card book-card">
-          <p class="book-meta">60 minutes · At your property</p>
-          <h3>In-person consultation</h3>
-          <p>A visit to walk through your space together and talk through what it could become, in the San Francisco Bay Area.</p>
-          <p class="book-price">$299</p>
-          <a href="https://cal.com/openstoreydesign/in-person-consultation" class="btn-primary" onclick="openBooking('in-person-consultation');return false;">Book in-person consultation</a>
-        </article>
-        </div>
-        <div class="services-cta">
-          <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
-          <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
-        </div>
       </div>
     </div>
   </section>
@@ -1691,6 +1669,33 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
 
   
 
+
+  <!-- Consultations -->
+  <section class="booking-section">
+        <div class="booking" id="book">
+          <p class="section-label">Consultations</p>
+          <div class="services-grid booking-grid">
+          <article class="service-card book-card">
+            <p class="book-meta">60 minutes · Video call</p>
+            <h3>Online consultation</h3>
+            <p>Focused, one-to-one design advice for your space, wherever you are in the world.</p>
+            <p class="book-price">$199</p>
+            <a href="https://cal.com/openstoreydesign/online-consultation" class="btn-primary" onclick="openBooking('online-consultation');return false;">Book online consultation</a>
+          </article>
+          <article class="service-card book-card">
+            <p class="book-meta">60 minutes · At your property</p>
+            <h3>In-person consultation</h3>
+            <p>A visit to walk through your space together and talk through what it could become, in the San Francisco Bay Area.</p>
+            <p class="book-price">$299</p>
+            <a href="https://cal.com/openstoreydesign/in-person-consultation" class="btn-primary" onclick="openBooking('in-person-consultation');return false;">Book in-person consultation</a>
+          </article>
+          </div>
+          <div class="services-cta">
+            <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
+            <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
+          </div>
+        </div>
+  </section>
 
 <footer>
     <span class="footer-copy">© 2026 OpenStorey · Swatika Upendran. All rights reserved.</span>
