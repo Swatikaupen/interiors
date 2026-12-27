@@ -1294,6 +1294,9 @@ html body .portfolio-grid .project-card:hover img{transform:scale(1.02);}
 html body .discovery-fab{position:fixed;right:1.5rem;bottom:1.5rem;z-index:900;box-shadow:0 10px 30px rgba(26,23,20,.22);}
 @media(max-width:600px){html body .discovery-fab{right:1rem;bottom:1rem;}}
 body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
+/* Room under the footer so the floating button never covers its links; a faint edge so it shows on dark pages */
+html body footer{padding-bottom:6.5rem;}
+html body .discovery-fab{border:1px solid rgba(255,255,255,.35);}
 </style>
 </head>
 <body>
