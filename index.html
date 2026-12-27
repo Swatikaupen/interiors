@@ -186,7 +186,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@300;400&family=Jost:wght@300;400;500&family=Gilda+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Italiana&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gilda+Display&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --ivory:#F5F0E8;--warm:#FAF8F4;--ink:#1A1714;
@@ -199,7 +199,7 @@
 }
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;background:var(--warm);}
-body{background:var(--warm);color:var(--ink);font-family:'Karla',sans-serif;font-weight:300;overflow-x:hidden;cursor:none;font-size:16px;}
+body{background:var(--warm);color:var(--ink);font-family:'EB Garamond',Georgia,serif;font-weight:300;overflow-x:hidden;cursor:none;font-size:16px;}
 
 /* grain */
 body::before{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px;}
@@ -245,10 +245,6 @@ h2 em{font-style:italic;color:var(--terra);}
 .hero-eyebrow{font-size:.58rem;letter-spacing:.38em;text-transform:uppercase;color:var(--blush);margin-bottom:1.8rem;opacity:0;animation:fadeUp 1s .3s forwards;}
 .hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,5.5vw,5.8rem);font-weight:300;line-height:1.04;color:#FAF8F4;opacity:0;animation:fadeUp 1s .55s forwards;}
 .hero-title em{font-style:italic;color:var(--blush);}
-/* Hero title: closest free match to The Seasons (paid); The Seasons is used first if a web licence is added */
-.hero-title{font-family:'Le Jour Serif','The Seasons','Gilda Display',Georgia,serif;font-weight:400;letter-spacing:-.005em;line-height:1.06;}
-.hero-title em{font-family:inherit;font-style:normal;}
-.hero-title .caps-tight{letter-spacing:-.04em;}
 .hero-row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:2.5rem;opacity:0;animation:fadeUp 1s .95s forwards;}
 .hero-sub{font-size:.87rem;line-height:1.95;color:rgba(250,248,244,.64);max-width:430px;}
 .hero-cta{display:flex;gap:1.5rem;align-items:center;}
@@ -350,7 +346,7 @@ h2 em{font-style:italic;color:var(--terra);}
 .faq-item{border-bottom:1px solid var(--mist);}
 .faq-item summary{list-style:none;cursor:pointer;padding:1.5rem 3rem 1.5rem 0;font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--ink);position:relative;}
 .faq-item summary::-webkit-details-marker{display:none;}
-.faq-item summary::after{content:'+';position:absolute;right:.2rem;top:1.35rem;font-family:'Karla',sans-serif;font-size:1.25rem;font-weight:300;color:var(--terra);}
+.faq-item summary::after{content:'+';position:absolute;right:.2rem;top:1.35rem;font-family:'EB Garamond',Georgia,serif;font-size:1.25rem;font-weight:300;color:var(--terra);}
 .faq-item[open] summary::after{content:'−';}
 .faq-answer{max-width:700px;padding:0 3rem 1.5rem 0;font-size:.9rem;line-height:1.9;color:var(--stone);}
 .faq-cta{margin-top:2.5rem;}
@@ -381,7 +377,7 @@ blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:cl
 .form-field{border-bottom:1px solid rgba(255,255,255,.1);padding:1.8rem 0;}
 .form-field:first-child{border-top:1px solid rgba(255,255,255,.1);}
 .form-field label{display:block;font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem;}
-.form-field input,.form-field textarea,.form-field select{width:100%;background:transparent;border:none;outline:none;font-family:'Karla',sans-serif;font-size:1rem;font-weight:300;color:var(--ivory);resize:none;appearance:none;-webkit-appearance:none;}
+.form-field input,.form-field textarea,.form-field select{width:100%;background:transparent;border:none;outline:none;font-family:'EB Garamond',Georgia,serif;font-size:1rem;font-weight:300;color:var(--ivory);resize:none;appearance:none;-webkit-appearance:none;}
 .form-field input::placeholder,.form-field textarea::placeholder{color:rgba(245,240,232,.55);}
 .form-field select option{background:var(--ink);}
 .form-field textarea{height:75px;}
@@ -449,7 +445,7 @@ blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:cl
 .conf-desc{font-size:.82rem;line-height:1.9;color:rgba(245,240,232,.45);margin-bottom:3rem;}
 .conf-pw-wrap{border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:1rem;margin-bottom:.8rem;}
 .conf-pw-label{display:block;font-size:.5rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;}
-.conf-pw-input{width:100%;background:transparent;border:none;outline:none;font-family:'Karla',sans-serif;font-size:1rem;font-weight:300;color:var(--ivory);letter-spacing:.35em;text-align:center;}
+.conf-pw-input{width:100%;background:transparent;border:none;outline:none;font-family:'EB Garamond',Georgia,serif;font-size:1rem;font-weight:300;color:var(--ivory);letter-spacing:.35em;text-align:center;}
 .conf-pw-input::placeholder{color:rgba(245,240,232,.2);letter-spacing:.1em;}
 .conf-err{font-size:.62rem;color:var(--terra);min-height:1.2rem;text-align:center;margin-bottom:1.5rem;}
 .conf-btn{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ink);background:var(--ivory);border:none;padding:1.1rem 3rem;cursor:none;width:100%;transition:background .3s,color .3s;}
@@ -797,7 +793,7 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
   cursor: none;
   padding: .65rem 1.5rem;
   border-radius: 100px;
-  font-family: 'Karla', sans-serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-size: .6rem;
   letter-spacing: .18em;
   text-transform: uppercase;
@@ -967,14 +963,14 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
   flex: 1; background: rgba(255,255,255,.07);
   border: 1px solid rgba(255,255,255,.15); border-right: none;
   outline: none; padding: .9rem 1.4rem;
-  font-family: 'Karla', sans-serif; font-size: .82rem; font-weight: 300;
+  font-family: 'EB Garamond', Georgia, serif; font-size: .82rem; font-weight: 300;
   color: var(--ivory); transition: border-color .3s;
 }
 .coming-soon-notify input::placeholder { color: rgba(245,240,232,.28); }
 .coming-soon-notify input:focus { border-color: rgba(255,255,255,.35); }
 .coming-soon-notify button {
   background: var(--terra); border: none; color: var(--ivory);
-  font-family: 'Karla', sans-serif; font-size: .58rem;
+  font-family: 'EB Garamond', Georgia, serif; font-size: .58rem;
   letter-spacing: .2em; text-transform: uppercase;
   padding: .9rem 1.6rem; cursor: none; white-space: nowrap;
   transition: background .3s;
@@ -1082,9 +1078,9 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 .cs-page-title em{font-style:italic;color:var(--gold);}
 .cs-page-desc{font-size:1rem;line-height:1.9;color:rgba(245,240,232,.5);margin-bottom:3rem;}
 .cs-notify{display:flex;max-width:380px;margin:0 auto 2rem;}
-.cs-notify input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-right:none;outline:none;padding:.9rem 1.4rem;font-family:'Karla',sans-serif;font-size:.95rem;color:var(--ivory);}
+.cs-notify input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-right:none;outline:none;padding:.9rem 1.4rem;font-family:'EB Garamond',Georgia,serif;font-size:.95rem;color:var(--ivory);}
 .cs-notify input::placeholder{color:rgba(245,240,232,.4);}
-.cs-notify button{background:var(--terra);border:none;color:var(--ivory);font-family:'Karla',sans-serif;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;padding:.9rem 1.6rem;cursor:pointer;transition:background .3s;}
+.cs-notify button{background:var(--terra);border:none;color:var(--ivory);font-family:'EB Garamond',Georgia,serif;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;padding:.9rem 1.6rem;cursor:pointer;transition:background .3s;}
 .cs-notify button:hover{background:var(--gold);}
 .cs-note{font-size:.68rem;line-height:1.6;color:rgba(245,240,232,.42);min-height:1.4rem;}
 .cs-back{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,240,232,.35);text-decoration:none;transition:color .3s;}
@@ -1130,6 +1126,122 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
 .sb-city svg{width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;color:var(--terra);}
 .sb-city .sb-label{margin-top:0;white-space:nowrap;}
 @media (max-width:768px){.stats-band > div.sb-cities-cell{grid-column:1/-1;border-right:none!important;border-bottom:none!important;}.sb-cities{justify-content:space-around;gap:1rem;}.sb-city svg{width:42px;height:42px;}}
+/* ── Style preview G (Dec 2026): warm cream and taupe palette inspired by vestahome.com; fonts matched to theflamingolife.com by eye: Italiana for titles, numbers and menu, EB Garamond for text and labels. Both free. Logo unchanged. ── */
+:root{
+  --warm:#FFFFFF;--ivory:#F7F4EF;--blush:#EFE6DB;
+  --terra:#807469;--gold:#B3A493;--clay:#C4B6A6;--stone:#6F675F;
+  --mist:#E3DDD5;--deep-earth:#5E554D;--ink:#1E1C1A;--charcoal:#2B2826;--deep:#2B2826;
+  --taupe:#807469;
+  --display:'Italiana',Georgia,serif;--stats:'Italiana',Georgia,serif;--text:'EB Garamond',Georgia,serif;
+}
+body{font-family:var(--text);font-weight:400;color:var(--ink);background:var(--warm);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+strong,b{font-weight:700;}
+p,li,.faq-answer,.hero-sub{font-family:var(--text);}
+.phil-left p,.services-lede,.service-card p,.about-text > p:not(.section-label),.phil-card p{line-height:1.85;}
+
+/* Logo stays as it is */
+.nav-logo{font-family:'Cormorant Garamond',serif;}
+
+/* Cream header, like a calm gallery wall */
+nav.scrolled{background:rgba(247,244,239,.97);box-shadow:0 1px 0 rgba(30,28,26,.06);}
+
+/* Titles: airy, all caps, generous tracking */
+.hero-title,h2,.service-card h3,.card-title,.step-title,.faq-item summary,.marquee-item{font-family:var(--display);font-weight:400;text-transform:uppercase;}
+.hero-title em,h2 em{font-style:normal;}
+h2{font-size:clamp(1.8rem,3.1vw,2.9rem);line-height:1.18;letter-spacing:.07em;text-wrap:balance;color:var(--ink);}
+h2 em{color:var(--taupe);}
+.service-card h3,.card-title,.step-title{font-size:clamp(1rem,1.25vw,1.2rem);letter-spacing:.09em;line-height:1.35;}
+.faq-item summary{font-size:clamp(.95rem,1.15vw,1.1rem);letter-spacing:.07em;line-height:1.5;}
+.marquee-item{letter-spacing:.14em;}
+
+/* Hero: light words over the warm photo */
+.hero-overlay{background:linear-gradient(to top,rgba(38,30,24,.62) 0%,rgba(38,30,24,.22) 45%,rgba(38,30,24,.06) 100%),linear-gradient(to right,rgba(38,30,24,.32) 0%,rgba(38,30,24,0) 65%);}
+.hero-title{font-size:clamp(2.3rem,5.2vw,5.4rem);line-height:1.12;letter-spacing:.06em;color:#FFFFFF;text-wrap:balance;}
+.hero-title em{color:var(--blush);}
+.hero-eyebrow{color:#FFFFFF;}
+.hero-sub{color:rgba(255,255,255,.88);font-weight:300;font-size:.95rem;}
+.hero-cta .btn-primary{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.6);color:#FFFFFF;}
+.hero-cta .btn-primary:hover{background:#FFFFFF;color:var(--ink);border-color:#FFFFFF;}
+
+/* Quotes and accent text */
+blockquote,.about-accent-box p,.quote-mark{font-family:var(--display);font-style:normal;font-weight:400;letter-spacing:.02em;}
+.about-accent-box{background:var(--taupe);}
+.about-accent-box p{color:#FFFFFF;font-size:1.08rem;line-height:1.7;}
+.about-accent-box cite{color:var(--blush);}
+
+/* Numbers: same display face, like a studio's figures */
+.sb-num,.stat-num,.step-num,.phil-card .num,.service-card .num{font-family:var(--stats);font-weight:400;letter-spacing:.04em;font-variant-numeric:lining-nums;}
+.stat-num{color:var(--taupe);}
+.phil-card .num,.service-card .num{color:var(--clay);}
+.phil-card::before{background:var(--taupe);height:1px;}
+
+/* Stats band in warm taupe with white figures */
+.stats-band{background:var(--taupe);}
+.stats-band .sb-num{color:#FFFFFF;}
+.stats-band .sb-label{color:rgba(255,255,255,.92);}
+.stats-band .sb-div{background:rgba(255,255,255,.35);}
+@media (max-width:1024px){.stats-band > div{border-color:rgba(255,255,255,.3)!important;}}
+
+/* Small labels: EB Garamond, uppercase, lightly spaced */
+.nav-links a,.section-label,.hero-eyebrow,.btn-primary,.btn-text,.btn-submit,.sb-label,.stat-label,.phil-card h3,.card-tag,.cite-name,.contact-label,.form-field label,.form-field input,.form-field select,.scope-tag,.footer-social a,.scroll-hint,.pt,.about-accent-box cite,.nav-sub{font-family:var(--text);font-weight:400;text-transform:uppercase;letter-spacing:.14em;font-size:max(.68rem,10.5px);}
+.form-field input::placeholder{text-transform:none;letter-spacing:.02em;}
+.form-field textarea{font-family:var(--text);}
+.section-label{color:var(--taupe);}
+.section-label::before{background:var(--taupe);}
+.btn-primary{background:var(--ink);color:#FFFFFF;}
+.btn-primary:hover{background:var(--taupe);}
+
+/* Contact in warm taupe */
+.contact{background:var(--taupe);}
+.contact h2{color:#FFFFFF;}
+.contact h2 em{color:var(--blush);}
+.contact .section-label,.contact-label,.form-field label{color:var(--blush);}
+.contact .section-label::before{background:var(--blush);}
+.contact-desc,.contact-value,.contact-value a{color:rgba(255,255,255,.9);}
+.contact-value a:hover{color:#FFFFFF;}
+.form-field,.form-field:first-child{border-color:rgba(255,255,255,.3);}
+.form-field input,.form-field textarea,.form-field select{color:#FFFFFF;}
+.form-field input::placeholder,.form-field textarea::placeholder{color:rgba(255,255,255,.72);}
+.form-field select option{background:var(--taupe);}
+.btn-submit{background:#FFFFFF;color:var(--ink);}
+.btn-submit:hover{background:var(--ink);color:#FFFFFF;}
+.contact .btn-primary{background:transparent;border:1px solid rgba(255,255,255,.7);color:#FFFFFF;}
+.contact .btn-primary:hover{background:#FFFFFF;color:var(--ink);}
+.contact .btn-text{color:#FFFFFF;}
+.form-note,.form-privacy-note{color:rgba(255,255,255,.8);}
+
+/* Light cream footer */
+footer{background:var(--ivory);border-top:1px solid var(--mist);}
+.footer-copy{color:rgba(30,28,26,.6);}
+.footer-social a{color:rgba(30,28,26,.68);}
+.footer-social a:hover{color:var(--ink);}
+
+.about-text > p.about-role{font-family:var(--text);font-size:max(.72rem,11px);letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-top:1.2rem;}
+/* A little more air between sections on larger screens */
+@media (min-width:1025px){
+  .philosophy,.services,.portfolio,.process,.faq{padding-top:6.5rem;padding-bottom:6.5rem;}
+  .about{padding-top:6.5rem;}
+  .contact{padding-top:6.5rem;padding-bottom:6.5rem;}
+}
+@media (max-width:768px){
+  .hero-title{font-size:clamp(1.9rem,8.4vw,2.6rem);line-height:1.18;letter-spacing:.05em;}
+  h2{font-size:clamp(1.5rem,6.6vw,2rem);letter-spacing:.05em;}
+}
+/* Flamingo-style type: thin, very widely spaced capitals over a classic Garamond text */
+body{font-size:17px;}
+.hero-title{letter-spacing:.12em;line-height:1.02;font-size:clamp(2.6rem,6.6vw,6.8rem);}
+h2{letter-spacing:.13em;line-height:1.15;font-size:clamp(1.9rem,3.4vw,3.2rem);}
+.service-card h3,.card-title,.step-title{letter-spacing:.12em;}
+.faq-item summary{letter-spacing:.1em;}
+blockquote,.about-accent-box p{font-family:var(--text);font-style:italic;letter-spacing:0;}
+.nav-links a{font-family:var(--display);font-weight:400;letter-spacing:.2em;font-size:max(.78rem,12px);}
+.section-label,.hero-eyebrow,.btn-primary,.btn-text,.btn-submit,.sb-label,.stat-label,.phil-card h3,.card-tag,.cite-name,.contact-label,.form-field label,.scope-tag,.footer-social a,.scroll-hint,.pt,.about-accent-box cite,.nav-sub,.about-text > p.about-role{font-family:var(--text);font-weight:500;letter-spacing:.2em;}
+.form-field input,.form-field select,.form-field textarea{font-family:var(--text);font-size:1.02rem;text-transform:none;letter-spacing:.01em;}
+.sb-num,.stat-num,.step-num,.phil-card .num,.service-card .num{letter-spacing:.06em;}
+@media (max-width:768px){
+  .hero-title{font-size:clamp(2rem,9vw,2.9rem);letter-spacing:.09em;line-height:1.1;}
+  h2{font-size:clamp(1.55rem,7vw,2.1rem);letter-spacing:.09em;}
+}
 </style>
 <!-- Cal.com booking embed begin -->
 <style>
@@ -1159,13 +1271,29 @@ function openStoreyBookingPath(slug){
   return q?path+'?'+q:path;
 }
 function openStoreyBookingUrl(slug){ return 'https://cal.com/'+openStoreyBookingPath(slug); }
-Cal("floatingButton", { calLink: openStoreyBookingPath('discovery-call'), buttonText: "Book a free discovery call", buttonColor: "#c4724a", buttonTextColor: "#f5f0e8", hideButtonIcon: true });
 Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTypeDetails: false, layout: "month_view" });
 </script>
 <!-- Cal.com booking embed end -->
 <style>
 /* Small spaced-caps labels and buttons in Jost */
 .section-label,.hero-eyebrow,.btn-primary,.btn-text,.btn-submit,.sb-label,.stat-label,.phil-card h3,.card-tag,.cite-name,.contact-label,.form-field label,.scope-tag,.footer-social a,.scroll-hint,.pt,.about-accent-box cite,.nav-sub,.about-text > p.about-role,.service-card p.book-meta,.booking-note,.notable-label,.notable-tag,.nav-links a{font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.18em;}
+</style>
+<style>
+/* Hero title in Gilda Display for now (Le Jour Serif and Amore wait for web licences) */
+html body h1.hero-title{font-family:'Gilda Display',Georgia,serif !important;font-weight:400 !important;text-transform:none !important;letter-spacing:-.005em !important;line-height:1.06 !important;}
+html body h1.hero-title em{font-family:inherit !important;font-style:normal !important;}
+html body h1.hero-title .caps-tight{letter-spacing:-.04em !important;}
+/* Small labels, buttons and menu in Jost */
+.section-label,.hero-eyebrow,.btn-primary,.btn-text,.btn-submit,.sb-label,.stat-label,.phil-card h3,.card-tag,.cite-name,.contact-label,.form-field label,.scope-tag,.footer-social a,.scroll-hint,.pt,.about-accent-box cite,.nav-sub,.about-text > p.about-role,.service-card p.book-meta,.booking-note,.notable-label,.notable-tag{font-family:'Jost',Helvetica,Arial,sans-serif!important;font-weight:400;letter-spacing:.18em;}
+.nav-links a{font-family:'Jost',Helvetica,Arial,sans-serif!important;font-weight:400;letter-spacing:.18em;}
+.phil-card .num{display:none!important;}
+/* Portfolio: every photo in the same 4:5 frame, gentle hover */
+html body .portfolio-grid .project-card img{height:auto!important;aspect-ratio:4/5;object-fit:cover;object-position:center;}
+html body .portfolio-grid .project-card:hover img{transform:scale(1.02);}
+/* Floating discovery call button */
+html body .discovery-fab{position:fixed;right:1.5rem;bottom:1.5rem;z-index:900;box-shadow:0 10px 30px rgba(26,23,20,.22);}
+@media(max-width:600px){html body .discovery-fab{right:1rem;bottom:1rem;}}
+body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
 </style>
 </head>
 <body>
@@ -1216,7 +1344,7 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
       <p class="hero-eyebrow">Boutique Interior Design Studio · San Francisco Bay Area</p>
       <h1 class="hero-title">Where <span class="caps-tight">LIVING</span><br>meets <em class="caps-tight">ART</em></h1>
       <div class="hero-row">
-        <p class="hero-sub">Bespoke residences and boutique hospitality interiors, where contemporary restraint meets the heritage craft of India: carved jali, hand-loomed textiles, stone and inlaid wood.</p>
+        <p class="hero-sub">Where the sensory richness of culture meets the quiet precision of contemporary California living — every project a translation between two worlds.</p>
         <div class="hero-cta">
           <a href="#" class="btn-primary" onclick="showPage('home','portfolio');return false;">View the Portfolio</a>
           <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-text" style="color:rgba(250,248,244,.7);border-bottom-color:rgba(250,248,244,.3);" onclick="openBooking();return false;">Book a free discovery call</a>
@@ -1266,7 +1394,7 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
   <section class="philosophy" id="philosophy">
     <div class="phil-left reveal">
       <div class="deco-line"></div>
-      <h2>Luxury, held<br>with <em>restraint</em></h2>
+      <h2>Luxury with<br>cultural <em>personality</em></h2>
       <p>We believe the most luxurious rooms are often the quietest: proportions that feel inevitable, materials that age with grace, and nothing that asks for attention it has not earned.</p>
       <p>Our work pairs contemporary minimalism with the heritage of Indian craft, from jali lattice and carved stone to hand-loomed textiles and inlaid wood, translated for modern life with reverence and restraint.</p>
     </div>
@@ -1296,7 +1424,7 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
       <div class="services-header">
         <div>
           <p class="section-label">Services</p>
-          <h2>Bespoke interiors,<br>considered <em>end to end</em></h2>
+          <h2>Bespoke <em>end to end</em><br>interiors</h2>
         </div>
         <p class="services-lede">Open Storey is a boutique interior design studio in the San Francisco Bay Area. We accept a small number of private residences and hospitality and retail spaces each year, and each project is led personally by founder and principal designer Swatika Upendran. Clients further afield are welcome through remote and international engagements.</p>
       </div>
@@ -1573,6 +1701,14 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
           <div class="card-title">Mirrored Entry Gallery</div>
         </div>
       </div>
+      <div class="project-card reveal" data-cat="bathroom">
+        <img src="assets/images/portfolio-green-marble-bathroom.jpg" data-k="iGRMB" alt="Open Storey interior, green tiled bathroom with a marble-topped oak vanity" loading="lazy" decoding="async">
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-tag">Bathroom</div>
+          <div class="card-title">Green Marble Bathroom</div>
+        </div>
+      </div>
     </div>
 
   </section>
@@ -1641,6 +1777,32 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
 
   
 
+  <!-- Consultations -->
+  <section class="booking-section">
+        <div class="booking" id="book">
+          <p class="section-label">Consultations</p>
+          <div class="services-grid booking-grid">
+          <article class="service-card book-card">
+            <p class="book-meta">60 minutes · Video call</p>
+            <h3>Online consultation</h3>
+            <p>A focused, one-to-one design conversation about your project: your space, your goals, your style, and how we might work together. We'll talk through scope, timeline and next steps, and you'll leave with a clear sense of direction for your home, wherever you are in the world.</p>
+            <p class="book-price">$199</p>
+            <a href="https://cal.com/openstoreydesign/online-consultation" class="btn-primary" onclick="openBooking('online-consultation');return false;">Book online consultation</a>
+          </article>
+          <article class="service-card book-card">
+            <p class="book-meta">60 minutes · At your property</p>
+            <h3>In-person consultation</h3>
+            <p>A walkthrough of your property. We begin by getting to know you, your space and how you plan to use it. We'll explore your vision and goals, and talk through any ideas or hurdles if renovation or expansion is involved. We'll look at any existing collectables that will be part of the design, and clarify any design choices you've already made or want to keep. Now serving the Peninsula, South Bay and East Bay.</p>
+            <p class="book-price">$299</p>
+            <a href="https://cal.com/openstoreydesign/in-person-consultation" class="btn-primary" onclick="openBooking('in-person-consultation');return false;">Book in-person consultation</a>
+          </article>
+          </div>
+          <div class="services-cta">
+            <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
+          </div>
+        </div>
+  </section>
+
   <!-- Contact -->
   <section class="contact" id="contact">
     <div class="contact-left">
@@ -1662,7 +1824,7 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
       </div>
       <div class="form-field"><label for="cf-msg">Tell us about your space</label><textarea id="cf-msg" name="message" placeholder="Location, scale, timeline and how you would like it to feel…"></textarea></div>
       <input type="text" name="_honey" id="cf-honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-      <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking();return false;">Book a free discovery call</a><span class="form-note" id="form-status">Response within 2 business days</span></div>
+      <div class="form-submit"><button class="btn-submit" id="contactSubmitBtn" type="button" onclick="sendEnquiry()">Send Enquiry</button><span class="form-note" id="form-status">Response within 2 business days</span></div>
       <p class="form-privacy-note">We use your enquiry details to respond and discuss your project. See our <a href="privacy.html">Privacy Policy</a>.</p>
     </div>
   </section>
@@ -1670,32 +1832,6 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
   
 
 
-  <!-- Consultations -->
-  <section class="booking-section">
-        <div class="booking" id="book">
-          <p class="section-label">Consultations</p>
-          <div class="services-grid booking-grid">
-          <article class="service-card book-card">
-            <p class="book-meta">60 minutes · Video call</p>
-            <h3>Online consultation</h3>
-            <p>A focused, one-to-one design conversation about your project: your space, your goals, your style, and how we might work together. We'll talk through scope, timeline and next steps, and you'll leave with a clear sense of direction for your home, wherever you are in the world.</p>
-            <p class="book-price">$199</p>
-            <a href="https://cal.com/openstoreydesign/online-consultation" class="btn-primary" onclick="openBooking('online-consultation');return false;">Book online consultation</a>
-          </article>
-          <article class="service-card book-card">
-            <p class="book-meta">60 minutes · At your property</p>
-            <h3>In-person consultation</h3>
-            <p>A visit to walk through your space together and talk through what it could become, in the San Francisco Bay Area.</p>
-            <p class="book-price">$299</p>
-            <a href="https://cal.com/openstoreydesign/in-person-consultation" class="btn-primary" onclick="openBooking('in-person-consultation');return false;">Book in-person consultation</a>
-          </article>
-          </div>
-          <div class="services-cta">
-            <a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
-            <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
-          </div>
-        </div>
-  </section>
 
 <footer>
     <span class="footer-copy">© 2026 OpenStorey · Swatika Upendran. All rights reserved.</span>
@@ -1742,7 +1878,7 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
       <div class="lock-icon">&#128274;</div>
       <p class="conf-eyebrow">Private Portfolio</p>
       <h2 class="conf-title">Confidential<br><em>Projects</em></h2>
-      <p class="conf-desc">Some of our most personal work is shared privately, at our clients' request or under NDA. Access is by invitation.</p>
+      <p class="conf-desc">This section contains projects under NDA or at client request for privacy. Access is by invitation only.</p>
       <div class="conf-pw-wrap">
         <label class="conf-pw-label">Access Password</label>
         <input class="conf-pw-input" type="password" id="pwInput" placeholder="· · · · · · · ·" onkeydown="if(event.key==='Enter')checkPw()">
@@ -1787,6 +1923,7 @@ Cal("ui", { cssVarsPerTheme: { light: { "cal-brand": "#c4724a" } }, hideEventTyp
   </footer>
   </div>
 
+<a href="https://cal.com/openstoreydesign/discovery-call" class="btn-primary discovery-fab" onclick="openBooking('discovery-call');return false;">Book a free discovery call</a>
 <script>
 // Cursor
 const cursor=document.getElementById('cursor'),ring=document.getElementById('cursorRing');
@@ -1916,6 +2053,7 @@ document.addEventListener('DOMContentLoaded',function(){
 const FORM_ENDPOINT='https://formsubmit.co/ajax/hello@openstorey.design';
 const _m={
   "iLR": "assets/images/home-hero.jpg",
+  "iGRMB": "assets/images/portfolio-green-marble-bathroom.jpg",
   "iFLOOR": "assets/images/detail-floor-inlay.jpg",
   "iLOTUS": "assets/images/finds-lotus-arabesque-tile-panel.jpg",
   "iGARU": "assets/images/finds-antique-garuda-figure.jpg",
