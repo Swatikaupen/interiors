@@ -1297,6 +1297,8 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
 /* Room under the footer so the floating button never covers its links; a faint edge so it shows on dark pages */
 html body footer{padding-bottom:6.5rem;}
 html body .discovery-fab{border:1px solid rgba(255,255,255,.35);}
+/* Footer links wrap on phones instead of running off the screen */
+@media(max-width:768px){html body .footer-social{flex-wrap:wrap;justify-content:center;gap:.9rem 1.4rem;}}
 </style>
 </head>
 <body>
