@@ -38,4 +38,3 @@
 - [Disclosure](https://openstorey.design/disclosure.html): affiliate and editorial disclosure
 - [Terms of Service](https://openstorey.design/terms.html): terms for the website and interior design services
 - [Privacy Policy](https://openstorey.design/privacy.html): information practices for the website, scheduling, and design services
-- [Pinterest](https://in.pinterest.com/openstorey/): the studio's inspiration boards
