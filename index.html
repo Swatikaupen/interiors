@@ -1330,7 +1330,6 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
   </button>
   <a href="#" class="nav-logo" onclick="showPage('home');return false;">
     Open Storey
-    <span class="nav-sub">Swatika Upendran</span>
   </a>
   <ul class="nav-links" id="mainNavLinks">
     <li><a href="#" onclick="showPage('home');return false;">Home</a></li>
@@ -1559,6 +1558,14 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
     </div>
 
     <div class="portfolio-grid" id="projGrid">
+      <div class="project-card reveal" data-cat="residential">
+        <img src="assets/images/portfolio-heritage-living-room.jpg" data-k="iHLR" alt="Open Storey interior, heritage living room with a coffered wood ceiling, a red Persian rug, a carved wooden wall panel and a Pichwai painting" loading="lazy" decoding="async">
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-tag">Residential</div>
+          <div class="card-title">Heritage Living Room</div>
+        </div>
+      </div>
       <div class="project-card reveal" data-cat="residential">
         <img src="assets/images/portfolio-family-residence.jpg" data-k="iLV1" alt="Open Storey interior, formal living room in a family residence" loading="lazy" decoding="async">
         <div class="card-overlay"></div>
@@ -2062,6 +2069,7 @@ const FORM_ENDPOINT='https://formsubmit.co/ajax/hello@openstorey.design';
 const _m={
   "iLR": "assets/images/home-hero.jpg",
   "iGRMB": "assets/images/portfolio-green-marble-bathroom.jpg",
+  "iHLR": "assets/images/portfolio-heritage-living-room.jpg",
   "iFLOOR": "assets/images/detail-floor-inlay.jpg",
   "iLOTUS": "assets/images/finds-lotus-arabesque-tile-panel.jpg",
   "iGARU": "assets/images/finds-antique-garuda-figure.jpg",
