@@ -1307,6 +1307,8 @@ html body h2{font-family:'Forum','Gilda Display',Georgia,serif !important;}
 /* Portfolio: every photo in the same 4:5 frame, gentle hover */
 html body .portfolio-grid .project-card img{height:auto!important;aspect-ratio:4/5;object-fit:cover;object-position:center;}
 html body .portfolio-grid .project-card:hover img{transform:scale(1.02);}
+/* Portfolio as an even grid on every screen, two across on phones (Dec 29) */
+@media(max-width:480px){html body .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.6rem!important;}html body .portfolio-grid .card-info{padding:.8rem!important;}html body .portfolio-grid .card-title{font-size:.72rem!important;letter-spacing:.08em!important;}html body .portfolio-grid .card-tag{margin-bottom:.25rem!important;}}
 /* Floating discovery call button */
 html body .discovery-fab{position:fixed;right:1.5rem;bottom:1.5rem;z-index:900;box-shadow:0 10px 30px rgba(26,23,20,.22);}
 @media(max-width:600px){html body .discovery-fab{right:1rem;bottom:1rem;}}
