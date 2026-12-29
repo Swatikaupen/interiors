@@ -1335,6 +1335,9 @@ html body .discovery-fab{position:fixed;right:1.5rem;bottom:1.5rem;z-index:900;b
 body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
 /* Footer links wrap on phones instead of running off the screen */
 @media(max-width:768px){html body .footer-social{flex-wrap:wrap;justify-content:center;gap:.9rem 1.4rem;}}
+/* Stats band without the projects count; services now in the scrolling band (Dec 29) */
+html body .stats-band{grid-template-columns:1fr 1px 2fr!important;}
+@media(max-width:768px){html body .stats-band{grid-template-columns:1fr!important;}html body .stats-band > div{border-right:none!important;text-align:center;}html body .stats-band > div:first-child{border-bottom:1px solid rgba(255,255,255,.3)!important;}}
 </style>
 </head>
 <body>
@@ -1398,34 +1401,28 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
   <!-- Marquee -->
   <div class="marquee-section">
     <div class="marquee-track">
-      <span class="marquee-item">Luxury Residential Spaces</span>
-      <span class="marquee-item">Retail Design</span>
-      <span class="marquee-item">Hospitality &amp; Commercial Spaces</span>
-      <span class="marquee-item">Visual Merchandising</span>
-      <span class="marquee-item">Art Direction</span>
-      <span class="marquee-item">Luxury Residential Spaces</span>
-      <span class="marquee-item">Retail Design</span>
-      <span class="marquee-item">Hospitality &amp; Commercial Spaces</span>
-      <span class="marquee-item">Visual Merchandising</span>
-      <span class="marquee-item">Art Direction</span>
-      <span class="marquee-item">Luxury Residential Spaces</span>
-      <span class="marquee-item">Retail Design</span>
-      <span class="marquee-item">Hospitality &amp; Commercial Spaces</span>
-      <span class="marquee-item">Visual Merchandising</span>
-      <span class="marquee-item">Art Direction</span>
-      <span class="marquee-item">Luxury Residential Spaces</span>
-      <span class="marquee-item">Retail Design</span>
-      <span class="marquee-item">Hospitality &amp; Commercial Spaces</span>
-      <span class="marquee-item">Visual Merchandising</span>
-      <span class="marquee-item">Art Direction</span>
+      <span class="marquee-item">Room revamps</span>
+      <span class="marquee-item">Renovations &amp; extensions</span>
+      <span class="marquee-item">New construction customizations</span>
+      <span class="marquee-item">Luxury retail, boutique &amp; hospitality</span>
+      <span class="marquee-item">Room revamps</span>
+      <span class="marquee-item">Renovations &amp; extensions</span>
+      <span class="marquee-item">New construction customizations</span>
+      <span class="marquee-item">Luxury retail, boutique &amp; hospitality</span>
+      <span class="marquee-item">Room revamps</span>
+      <span class="marquee-item">Renovations &amp; extensions</span>
+      <span class="marquee-item">New construction customizations</span>
+      <span class="marquee-item">Luxury retail, boutique &amp; hospitality</span>
+      <span class="marquee-item">Room revamps</span>
+      <span class="marquee-item">Renovations &amp; extensions</span>
+      <span class="marquee-item">New construction customizations</span>
+      <span class="marquee-item">Luxury retail, boutique &amp; hospitality</span>
     </div>
   </div>
 
   <!-- Stats Band -->
   <div class="stats-band">
     <div><div class="sb-num">10+</div><div class="sb-label">Years of Practice</div></div>
-    <div class="sb-div"></div>
-    <div><div class="sb-num">20+</div><div class="sb-label">Projects Realized</div></div>
     <div class="sb-div"></div>
     <div class="sb-cities-cell"><div class="sb-cities" role="list" aria-label="Barcelona, Chennai and San Francisco"><div class="sb-city" role="listitem"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 56H54"/><path d="M15.4 56V32L18 22L20.6 32V56"/><path d="M22 56V23L25 13L28 23V56"/><path d="M29 56V15L32 5L35 15V56"/><path d="M36 56V23L39 13L42 23V56"/><path d="M43.4 56V32L46 22L48.6 32V56"/><circle cx="18" cy="20.3" r="1"/><circle cx="25" cy="11.3" r="1"/><circle cx="32" cy="3.3" r="1"/><circle cx="39" cy="11.3" r="1"/><circle cx="46" cy="20.3" r="1"/></svg><span class="sb-label">Barcelona</span></div><div class="sb-city" role="listitem"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 56H54"/><path d="M13 56L22 24H42L51 56"/><path d="M15.25 48H48.75M17.5 40H46.5M19.75 32H44.25"/><path d="M20 24V21Q32 12 44 21V24"/><path d="M26 17.6V14M32 16.5V12M38 17.6V14"/><circle cx="26" cy="13" r="1"/><circle cx="32" cy="11" r="1"/><circle cx="38" cy="13" r="1"/><path d="M29 56V50Q32 46 35 50V56"/></svg><span class="sb-label">Chennai</span></div><div class="sb-city" role="listitem"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M2 44H62"/><path d="M16 52V12M20 52V12M44 52V12M48 52V12"/><path d="M16 16H20M16 24H20M16 33H20M44 16H48M44 24H48M44 33H48"/><path d="M2 36L18 12Q32 42 46 12L62 36"/><path d="M10 24V44M25 23.3V44M32 27V44M39 23.3V44M54 24V44"/><path d="M6 56Q10 54 14 56T22 56T30 56T38 56T46 56T54 56T62 56"/></svg><span class="sb-label">San Francisco</span></div></div></div>
     
@@ -1469,21 +1466,6 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
         </div>
         <p class="services-lede">Open Storey is a boutique interior design studio in the San Francisco Bay Area. We accept a small number of private residences and hospitality and retail spaces each year, and each project is led personally by founder and principal designer Swatika Upendran. Clients further afield are welcome through remote and international engagements.</p>
       </div>
-      <div class="services-grid svc-five">
-        <article class="service-card">
-          <h3>Room revamps</h3>
-        </article>
-        <article class="service-card">
-          <h3>Renovations &amp; extensions</h3>
-        </article>
-        <article class="service-card">
-          <h3>New construction customizations</h3>
-        </article>
-        <article class="service-card">
-          <h3>Luxury retail, boutique &amp; hospitality</h3>
-        </article>
-      </div>
-
         <!-- Consultations -->
         <div class="booking" id="book">
           <p class="section-label">Consultations</p>
