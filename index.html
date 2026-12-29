@@ -1253,6 +1253,13 @@ blockquote,.about-accent-box p{font-family:var(--text);font-style:italic;letter-
 .service-card p.book-price{font-size:1.45rem;line-height:1.2;color:var(--ink);margin:1.2rem 0 1.5rem;}
 .book-card .btn-primary{margin-top:auto;align-self:flex-start;}
 .book-card > p:last-of-type{margin-bottom:1.8rem;}
+/* Services and consultations in one section (Dec 29) */
+.services .booking{margin:4.5rem 0 0;max-width:none;}
+.services .booking-grid{max-width:none;}
+.booking-intro{font-size:.94rem;line-height:1.9;color:var(--deep-earth);max-width:560px;margin:.4rem 0 2rem;}
+@media(min-width:1025px){.services-grid.svc-five{grid-template-columns:repeat(6,1fr);}.svc-five .service-card{grid-column:span 2;}.svc-five .service-card:nth-child(n+4){grid-column:span 3;}}
+@media(min-width:769px) and (max-width:1024px){.services-grid.svc-five{grid-template-columns:repeat(2,1fr);}.svc-five .service-card:last-child{grid-column:1/-1;}}
+@media(max-width:768px){.services .booking{margin-top:3rem;}}
 .booking-note{margin-top:1.5rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);}
 @media (max-width:768px){.booking-grid{grid-template-columns:1fr;}.booking-section{padding:4rem 1.6rem;}}
 </style>
@@ -1438,35 +1445,33 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
         </div>
         <p class="services-lede">Open Storey is a boutique interior design studio in the San Francisco Bay Area. We accept a small number of private residences and hospitality and retail spaces each year, and each project is led personally by founder and principal designer Swatika Upendran. Clients further afield are welcome through remote and international engagements.</p>
       </div>
-      <div class="services-grid">
+      <div class="services-grid svc-five">
         <article class="service-card">
-          <div class="num">01</div>
-          <h3>Private residences</h3>
-          <p>Whole-home and single-room commissions for homes that feel personal, layered and calm, across San Francisco and the wider Bay Area.</p>
+          <h3>Room revamps</h3>
+          <p>A single room, beautifully reimagined. New layouts, finishes and furnishings for the spaces you use most, without the upheaval of a full renovation.</p>
         </article>
         <article class="service-card">
-          <div class="num">02</div>
-          <h3>Space planning</h3>
-          <p>Layouts that give every room purpose and ease, with flow, light and proportion resolved before a single finish is chosen.</p>
+          <h3>Renovations</h3>
+          <p>Kitchen, bath and whole-home remodels, with every material, detail and trade coordinated from the first sketch to the final walk-through.</p>
         </article>
         <article class="service-card">
-          <div class="num">03</div>
-          <h3>Boutique hospitality &amp; retail</h3>
-          <p>Material-rich spaces for boutiques, showrooms and hospitality, shaped around how guests arrive, linger and remember a place.</p>
+          <h3>New construction planning</h3>
+          <p>Design guidance from the earliest drawings, so layout, light, storage and finishes are resolved before the first wall goes up.</p>
         </article>
         <article class="service-card">
-          <div class="num">04</div>
-          <h3>Vastu consultation</h3>
-          <p>A considered review of orientation and balance, so your floor plan supports everyday life as gracefully as it looks.</p>
+          <h3>Retail &amp; boutique planning</h3>
+          <p>Material-rich boutiques, showrooms and hospitality spaces, shaped around how guests arrive, linger and remember a place.</p>
+        </article>
+        <article class="service-card">
+          <h3>Vastu-aligned design</h3>
+          <p>Floor plans and interiors arranged around orientation and balance, so your home follows Vastu principles as gracefully as it looks.</p>
         </article>
       </div>
-    </div>
-  </section>
 
-  <!-- Consultations -->
-  <section class="booking-section">
+        <!-- Consultations -->
         <div class="booking" id="book">
           <p class="section-label">Consultations</p>
+          <p class="booking-intro">Every project begins with a conversation. Book a one-hour consultation by video, or in person at your property in the Bay Area.</p>
           <div class="services-grid booking-grid">
           <article class="service-card book-card">
             <p class="book-meta">60 minutes · Video call</p>
@@ -1485,6 +1490,7 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
             <span class="btn-text">Bay Area studio · remote and international commissions welcome</span>
           </div>
         </div>
+    </div>
   </section>
 
   <!-- About -->
