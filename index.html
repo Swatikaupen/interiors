@@ -1317,6 +1317,13 @@ html body .nav-logo .logo-dark{display:none;}
 html body nav.scrolled .nav-logo .logo-light{display:none;}
 html body nav.scrolled .nav-logo .logo-dark{display:block;}
 @media(max-width:768px){html body .nav-logo img{height:40px;}html body .nav-logo .logo-light{display:none;}html body .nav-logo .logo-dark{display:block;}}
+/* Services as a light row of names, no boxes or dividers (Dec 29) */
+html body .services-grid.svc-five{display:flex!important;flex-wrap:wrap;gap:.8rem 3rem;background:none!important;}
+html body .svc-five .service-card{background:none!important;padding:0!important;min-height:0!important;border:0!important;}
+html body .svc-five .service-card h3{margin:0!important;}
+html body .services .services-header{margin-bottom:2rem;}
+html body .services .booking{margin-top:3rem;}
+@media(max-width:768px){html body .services-grid.svc-five{flex-direction:column;gap:.7rem;}html body .services .booking{margin-top:2.5rem;}}
 /* Portfolio grid (Dec 29): photos always side by side, three across, two on narrower screens; same-size 4:5 tiles */
 html body #projGrid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:1rem!important;width:100%;}
 html body #projGrid > .project-card{grid-column:auto!important;grid-row:auto!important;min-width:0;width:auto!important;}
@@ -1474,9 +1481,6 @@ body.menu-open .discovery-fab{opacity:0;pointer-events:none;}
         </article>
         <article class="service-card">
           <h3>Retail, boutique &amp; luxury hospitality</h3>
-        </article>
-        <article class="service-card">
-          <h3>Vastu-aligned design</h3>
         </article>
       </div>
 
