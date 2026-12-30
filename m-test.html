@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;font:12px monospace;background:#ddd}#info{padding:4px 8px;min-height:18px;max-width:880px;word-break:break-all}iframe{border:0;background:#fff;display:block}</style></head><body>
-<div id="info">loading</div><iframe id="f"></iframe>
+<div id="info">loading</div><iframe id="f" aria-hidden="true" tabindex="-1"></iframe>
 <script>
 var q=new URLSearchParams(location.search),w=+q.get('w')||375,h=+q.get('h')||812,src=q.get('src')==='old'?'../main/index.html':'index.html';
 var f=document.getElementById('f');f.width=w;f.height=h;setTimeout(function(){f.src=src;},2500);
