@@ -2875,8 +2875,8 @@ function sendCuratedNotify(){
   html body .m-open .m-toggle::after{content:"\2013";}
   html body #portfolio .m-toggle-wrap{display:block !important;text-align:center;}
   html body .m-only{display:block;}
-  html body .m-call{margin-top:1.2rem;font-size:.82rem;color:var(--deep-earth);}
-  html body .m-call a{color:var(--terra);border-bottom:1px solid currentColor;}
+  html body .m-call{margin-top:1.4rem;font-size:.85rem;color:var(--deep-earth);}
+  html body .m-call a{display:block;margin-top:.6rem;padding:1rem 1.2rem;border:1px solid var(--ink);color:var(--ink);text-align:center;font-family:var(--label,inherit);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;}
 
   /* Portfolio: first 6 photos, the rest behind "See all" */
   html body #portfolio.m-fold:not(.m-open) #projGrid .project-card:nth-child(n+7){display:none !important;}
@@ -2890,6 +2890,7 @@ function sendCuratedNotify(){
 
   /* Philosophy */
   html body #philosophy.m-fold:not(.m-open){gap:0;}
+  html body #philosophy.m-fold:not(.m-open) .phil-left h2{margin-bottom:0;}
   html body #philosophy.m-fold:not(.m-open) .phil-left p,
   html body #philosophy.m-fold:not(.m-open) .phil-right{display:none;}
 
