@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;font:12px monospace;background:#ddd}#info{padding:4px 8px;height:18px}iframe{border:0;background:#fff;display:block}</style></head><body>
+<div id="info">loading</div><iframe id="f"></iframe>
+<script>
+var q=new URLSearchParams(location.search),w=+q.get('w')||375,h=+q.get('h')||812,src=q.get('src')==='old'?'../main/index.html':'index.html';
+var f=document.getElementById('f');f.width=w;f.height=h;f.src=src;
+f.onload=function(){setTimeout(function(){var d=f.contentDocument,win=f.contentWindow;
+ d.querySelectorAll('.reveal').forEach(function(r){r.classList.add('visible')});
+ (q.get('open')||'').split(',').filter(Boolean).forEach(function(id){var b=d.querySelector('#'+id+' .m-toggle');if(b)b.click();});
+ setTimeout(function(){var H=d.documentElement.scrollHeight;var y=q.get('y')||'0';
+  if(y.indexOf('#')===0){var el=d.querySelector(y);y=el?el.getBoundingClientRect().top+win.scrollY-(+q.get('off')||70):0;}
+  win.scrollTo(0,+y);
+  var ids=['portfolio','services','book','about','faq','contact'],pos=ids.map(function(i){var e=d.getElementById(i);return e?i+':'+Math.round(e.getBoundingClientRect().top+win.scrollY):''}).join(' ');
+  document.getElementById('info').textContent=src+' w'+w+' H='+H+' '+pos;},400);},1500);};
+</script></body></html>
