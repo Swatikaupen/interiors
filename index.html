@@ -2842,90 +2842,95 @@ function sendCuratedNotify(){
 }
 
 </script>
-<!-- Phone layout: shorter page, photos and booking first, fold-away sections (phones only; computer layout unchanged) -->
+<!-- Phone layout: fold-away sections so the page scrolls less (phones only; same order as computers; computer layout unchanged) -->
 <style id="phone-short">
 .m-toggle,.m-only{display:none;}
 @media (max-width:768px){
-  html body #page-home.active{display:flex;flex-direction:column;}
-  html body #page-home>*{order:20;min-width:0;width:100%;max-width:100%;box-sizing:border-box;}
-  html body #page-home>.hero{order:1;}
-  html body #page-home>.marquee-section{order:2;}
-  html body #page-home>#portfolio{order:3;}
-  html body #page-home>#services{order:4;}
-  html body #page-home>#philosophy{order:5;}
-  html body #page-home>#about{order:6;}
-  html body #page-home>.stats-band{order:7;}
-  html body #page-home>#process{order:8;}
-  html body #page-home>#faq{order:9;}
-  html body #page-home>#contact{order:10;}
-  html body #page-home>footer{order:11;}
+  html,body{overflow-x:hidden;}
+  /* Keep things still on phones: no slide-in as you scroll */
+  html body .reveal{opacity:1 !important;transform:none !important;transition:none !important;}
 
-  html body .hero{height:78svh;min-height:500px;}
-  html body .hero .scroll-hint{display:none;}
-  html body #portfolio{padding:2.6rem 1.6rem 2.4rem;}
-  html body #portfolio .portfolio-header{margin-bottom:1.2rem;}
-  html body #services,html body #philosophy,html body #process,html body #faq{padding-top:2.8rem;padding-bottom:2.8rem;}
-  html body #about{padding:2.8rem 1.6rem 2.4rem;}
-  html body #contact{padding-top:3rem;padding-bottom:3rem;gap:2rem;}
-  html body .stats-band{padding-top:1.6rem;padding-bottom:1.6rem;}
-  html body .faq-intro{display:none;}
+  /* Free discovery call: a clear button in the hero */
+  html body .hero-cta .btn-text{display:block;width:100%;box-sizing:border-box;padding:1rem 1.2rem;text-align:center;border:1px solid rgba(250,248,244,.75) !important;color:#FAF8F4 !important;text-decoration:none;}
 
-  html body .m-toggle{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.4rem;padding:.35rem 0;background:none;border:0;border-bottom:1px solid currentColor;border-radius:0;font-family:'Jost',Helvetica,Arial,sans-serif;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);cursor:pointer;-webkit-tap-highlight-color:transparent;}
+  html body .m-toggle{display:inline-flex;align-items:center;gap:.6rem;margin:1.2rem 0 0;padding:.35rem 0;background:none;border:0;border-bottom:1px solid currentColor;border-radius:0;font-family:'Jost',Helvetica,Arial,sans-serif;font-size:.66rem;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);cursor:pointer;-webkit-tap-highlight-color:transparent;}
   html body .m-toggle::after{content:"+";font-size:1rem;line-height:1;letter-spacing:0;}
   html body .m-open .m-toggle::after{content:"\2013";}
-  html body #portfolio .m-toggle-wrap{display:block !important;text-align:center;}
+  html body #portfolio .m-toggle-wrap{display:block !important;text-align:center;margin-top:.6rem;}
+  html body #portfolio .m-toggle-wrap.m-hide{display:none !important;}
   html body .m-only{display:block;}
   html body .m-call{margin-top:1.4rem;font-size:.85rem;color:var(--deep-earth);}
   html body .m-call a{display:block;margin-top:.6rem;padding:1rem 1.2rem;border:1px solid var(--ink);color:var(--ink);text-align:center;text-decoration:none;font-family:'Jost',Helvetica,Arial,sans-serif;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;}
 
-  /* Portfolio: first 6 photos, the rest behind "See all" */
-  html body #portfolio.m-fold:not(.m-open) #projGrid .project-card:nth-child(n+7){display:none !important;}
-
-  /* Consultations: short cards, details on tap */
-  html body #services.m-fold:not(.m-open) .services-lede,
-  html body #services.m-fold:not(.m-open) .book-card>p:not(.book-meta){display:none;}
-  html body #services .services-header{margin-bottom:1.2rem;gap:1rem;}
-  html body #services .booking{margin-top:1.4rem;}
-  html body #services .book-card h3{margin-bottom:1rem;}
-
-  /* Philosophy */
+  /* Philosophy: heading, the rest on tap */
   html body #philosophy.m-fold:not(.m-open){gap:0;}
-  html body #philosophy.m-fold:not(.m-open) .phil-left h2{margin-bottom:0;}
   html body #philosophy.m-fold:not(.m-open) .phil-left p,
   html body #philosophy.m-fold:not(.m-open) .phil-right{display:none;}
 
-  /* About: heading and first paragraph, the rest on tap */
-  html body #about.m-fold:not(.m-open) .about-visual,
+  /* Services: consultation cards and Book buttons stay; longer text on tap */
+  html body #services.m-fold:not(.m-open) .services-lede,
+  html body #services.m-fold:not(.m-open) .book-card>p:not(.book-meta){display:none;}
+
+  /* About: portrait, heading and role stay; the story on tap */
   html body #about.m-fold:not(.m-open) .about-text>p.m-more-p,
   html body #about.m-fold:not(.m-open) .notable-projects{display:none;}
-  html body #about.m-open .about-visual{order:2;margin:2.4rem 0 3rem;}
-  html body #about .about-text>p.m-keep{margin-top:1.2rem !important;}
 
-  /* Process: step names only, details on tap */
+  /* Portfolio: first 6 photos, the rest behind "See all" */
+  html body #portfolio.m-fold:not(.m-open) #projGrid .project-card:nth-child(n+7){display:none !important;}
+
+  /* Process: step names stay; descriptions on tap */
   html body #process.m-fold:not(.m-open) .step-text{display:none;}
-  html body #process.m-fold:not(.m-open) .process-steps{gap:1rem;margin-top:1.6rem;grid-template-columns:1fr 1fr;}
-  html body #process.m-fold:not(.m-open) .step-num{font-size:2rem;margin-bottom:.3rem;}
+
+  /* FAQ: questions folded away; the discovery call button stays */
+  html body #faq.m-fold:not(.m-open) .faq-intro,
+  html body #faq.m-fold:not(.m-open) .faq-list{display:none;}
 }
 </style>
 <script>
 (function(){
-  var home=document.getElementById('page-home');
-  if(!home)return;
-  function toggle(sec,place,closed,opened,onClose){
+  if(!document.getElementById('page-home'))return;
+  function toggle(sec,place,closed,opened){
     if(!sec)return null;
     sec.classList.add('m-fold');
     var b=document.createElement('button');
     b.type='button';b.className='m-toggle';b.setAttribute('aria-expanded','false');b.textContent=closed;
     b.addEventListener('click',function(){
+      var top=b.getBoundingClientRect().top;
       var open=!sec.classList.contains('m-open');
       sec.classList.toggle('m-open',open);
       b.setAttribute('aria-expanded',open?'true':'false');
       b.textContent=open?opened:closed;
-      if(!open){var r=sec.getBoundingClientRect();if(r.top<0)sec.scrollIntoView({block:'start'});if(onClose)onClose();}
+      /* keep the button where it was on screen, so nothing jumps */
+      var diff=b.getBoundingClientRect().top-top;
+      if(Math.abs(diff)>1)window.scrollBy(0,diff);
     });
     place(b);
     return b;
   }
+  function after(ref){return function(b){ref.parentNode.insertBefore(b,ref.nextSibling);};}
+
+  /* Philosophy */
+  var ph=document.getElementById('philosophy'),ph2=ph&&ph.querySelector('.phil-left h2');
+  if(ph2)toggle(ph,after(ph2),'Read more','Show less');
+
+  /* Services */
+  var svc=document.getElementById('services'),sh=svc&&svc.querySelector('.services-header h2'),bgrid=svc&&svc.querySelector('.booking-grid');
+  if(sh)toggle(svc,after(sh),'Read more','Show less');
+  if(bgrid){
+    var call=document.createElement('p');call.className='m-only m-call';
+    call.innerHTML='Not sure yet? <a href="https://cal.com/openstoreydesign/discovery-call">Book a free discovery call</a>';
+    call.querySelector('a').addEventListener('click',function(e){if(typeof openBooking==='function'){e.preventDefault();openBooking();}});
+    bgrid.parentNode.insertBefore(call,bgrid.nextSibling);
+  }
+
+  /* About */
+  var ab=document.getElementById('about'),at=ab&&ab.querySelector('.about-text');
+  if(at){
+    var role=at.querySelector('.about-role')||at.querySelector('h2');
+    at.querySelectorAll(':scope > p:not(.section-label):not(.about-role)').forEach(function(p){p.classList.add('m-more-p');});
+    toggle(ab,after(role),'Read more about Swatika','Show less');
+  }
+
   /* Portfolio */
   var port=document.getElementById('portfolio'),grid=document.getElementById('projGrid');
   if(port&&grid){
@@ -2934,34 +2939,18 @@ function sendCuratedNotify(){
     var pb=toggle(port,function(b){wrap.appendChild(b);grid.parentNode.insertBefore(wrap,grid.nextSibling);},'See all '+n+' projects','Show fewer');
     port.querySelectorAll('.pt').forEach(function(t){t.addEventListener('click',function(){
       var all=(t.getAttribute('data-label')||'')==='All';
-      if(!all){port.classList.add('m-open');wrap.style.visibility='hidden';}
-      else{wrap.style.visibility='';if(pb)pb.textContent=port.classList.contains('m-open')?'Show fewer':'See all '+n+' projects';}
+      if(!all){port.classList.add('m-open');wrap.classList.add('m-hide');}
+      else{wrap.classList.remove('m-hide');if(pb)pb.textContent=port.classList.contains('m-open')?'Show fewer':'See all '+n+' projects';}
     });});
   }
-  /* Consultations */
-  var svc=document.getElementById('services'),bgrid=svc&&svc.querySelector('.booking-grid');
-  if(svc&&bgrid){
-    var call=document.createElement('p');call.className='m-only m-call';
-    call.innerHTML='Not sure yet? <a href="https://cal.com/openstoreydesign/discovery-call">Book a free discovery call</a>';
-    var a=call.querySelector('a');
-    a.addEventListener('click',function(e){if(typeof openBooking==='function'){e.preventDefault();openBooking();}});
-    bgrid.parentNode.insertBefore(call,bgrid.nextSibling);
-    toggle(svc,function(b){call.parentNode.insertBefore(b,call.nextSibling);},'More about consultations','Less');
-  }
-  /* Philosophy */
-  var ph=document.getElementById('philosophy'),pl=ph&&ph.querySelector('.phil-left');
-  if(pl)toggle(ph,function(b){pl.appendChild(b);},'Read our philosophy','Show less');
-  /* About */
-  var ab=document.getElementById('about'),at=ab&&ab.querySelector('.about-text');
-  if(at){
-    var ps=at.querySelectorAll(':scope > p:not(.section-label):not(.about-role)');
-    ps.forEach(function(p,i){p.classList.add(i===0?'m-keep':'m-more-p');});
-    var np=at.querySelector('.notable-projects');
-    toggle(ab,function(b){at.appendChild(b);},'Read more about Swatika','Show less');
-  }
+
   /* Process */
-  var pr=document.getElementById('process'),pi=pr&&pr.querySelector('.process-inner');
-  if(pi)toggle(pr,function(b){pi.appendChild(b);},'See each step','Show less');
+  var pr=document.getElementById('process'),pr2=pr&&pr.querySelector('.process-inner h2');
+  if(pr2)toggle(pr,after(pr2),'See each step','Show less');
+
+  /* FAQ */
+  var fq=document.getElementById('faq'),fq2=fq&&fq.querySelector('.faq-inner h2');
+  if(fq2)toggle(fq,after(fq2),'See common questions','Hide questions');
 })();
 </script>
 </body>
